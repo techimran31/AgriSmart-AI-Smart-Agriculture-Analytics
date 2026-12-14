@@ -94,11 +94,10 @@ def apply_dark_theme():
 def render_sidebar():
     apply_dark_theme()
 
-    # Clickable logo / Home link
+    # AgriSmart AI logo without the Home symbol
     st.sidebar.page_link(
         PAGES["home"],
-        label="🌱 AgriSmart AI",
-        icon="🏠"
+        label="🌱 AgriSmart AI"
     )
 
     st.sidebar.caption("SMART AGRICULTURE ANALYTICS")
