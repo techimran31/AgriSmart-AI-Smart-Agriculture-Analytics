@@ -1,1 +1,0 @@
-# AgriSmart AI backend package
