@@ -397,7 +397,7 @@ def render_sidebar() -> dict:
     user = require_auth(PAGES["home"])
     apply_theme(hide_sidebar=False)
 
-    render_brand_logo(container=st, key="page_brand_logo", align="right")
+    render_brand_logo(container=st, key="page_brand_logo", align="left")
     render_brand_logo(container=st.sidebar, key="sidebar_brand_logo")
     st.sidebar.caption(f"Signed in as **{user['full_name']}**")
     st.sidebar.divider()

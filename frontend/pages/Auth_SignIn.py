@@ -19,8 +19,8 @@ if is_authenticated():
 apply_theme(hide_sidebar=True)
 apply_auth_styles()
 
-# Top-right header logo
-render_brand_logo(key="signin_brand_logo", align="right")
+# Top-left header logo
+render_brand_logo(key="signin_brand_logo", align="left")
 
 st.html('<div style="height: 3.5vh;"></div>')
 
