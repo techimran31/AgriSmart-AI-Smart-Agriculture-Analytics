@@ -1,0 +1,1001 @@
+year,month,quarter,broad_season,state,district,crop,area,production,yield
+2024,6,Q2,Late Rabi / Zaid,Andhra Pradesh,Kurnool,Sugarcane,424.47,20379.36,48.01
+2025,9,Q3,Kharif,Punjab,Patiala,Soybean,475.92,872.16,1.83
+2024,5,Q2,Late Rabi / Zaid,Punjab,Patiala,Maize,393.44,1702.26,4.33
+2023,6,Q2,Late Rabi / Zaid,West Bengal,Hooghly,Maize,341.66,1127.56,3.3
+2023,8,Q3,Kharif,Punjab,Jalandhar,Wheat,225.63,885.7,3.93
+2025,9,Q3,Kharif,Uttar Pradesh,Agra,Soybean,132.89,258.42,1.94
+2024,2,Q1,Rabi / Late Rabi,Maharashtra,Pune,Soybean,451.96,715.49,1.58
+2023,11,Q4,Kharif / Rabi Transition,Rajasthan,Ajmer,Sugarcane,292.34,23645.44,80.88
+2024,6,Q2,Late Rabi / Zaid,Maharashtra,Pune,Cotton,408.49,783.26,1.92
+2025,8,Q3,Kharif,Karnataka,Bengaluru Rural,Turmeric,201.17,1106.59,5.5
+2025,5,Q2,Late Rabi / Zaid,Maharashtra,Solapur,Pulses,415.85,433.11,1.04
+2022,10,Q4,Kharif / Rabi Transition,Karnataka,Tumakuru,Rice,476.42,1983.75,4.16
+2023,10,Q4,Kharif / Rabi Transition,Maharashtra,Kolhapur,Chilli,349.87,828.76,2.37
+2022,6,Q2,Late Rabi / Zaid,Maharashtra,Nashik,Turmeric,293.24,1158.09,3.95
+2024,8,Q3,Kharif,Andhra Pradesh,Kurnool,Chilli,344.34,971.21,2.82
+2022,5,Q2,Late Rabi / Zaid,Gujarat,Vadodara,Sugarcane,144.46,9071.08,62.79
+2022,3,Q1,Rabi / Late Rabi,West Bengal,Bankura,Pulses,183.2,200.93,1.1
+2024,2,Q1,Rabi / Late Rabi,Andhra Pradesh,Krishna,Chilli,474.66,1201.92,2.53
+2023,10,Q4,Kharif / Rabi Transition,Maharashtra,Nagpur,Cotton,33.17,61.4,1.85
+2024,9,Q3,Kharif,Telangana,Khammam,Groundnut,113.54,257.87,2.27
+2023,9,Q3,Kharif,West Bengal,Bardhaman,Groundnut,240.99,520.86,2.16
+2024,8,Q3,Kharif,Maharashtra,Kolhapur,Cotton,70.84,124.0,1.75
+2023,11,Q4,Kharif / Rabi Transition,Tamil Nadu,Tiruchirappalli,Groundnut,174.2,430.17,2.47
+2025,4,Q2,Late Rabi / Zaid,Rajasthan,Kota,Turmeric,280.63,1381.94,4.92
+2023,11,Q4,Kharif / Rabi Transition,Andhra Pradesh,Anantapur,Wheat,137.37,471.29,3.43
+2024,7,Q3,Kharif,Maharashtra,Solapur,Wheat,516.84,1800.51,3.48
+2024,6,Q2,Late Rabi / Zaid,Maharashtra,Kolhapur,Cotton,358.78,607.57,1.69
+2022,10,Q4,Kharif / Rabi Transition,Rajasthan,Udaipur,Sugarcane,44.14,3655.55,82.82
+2024,2,Q1,Rabi / Late Rabi,Telangana,Nizamabad,Turmeric,360.83,1792.52,4.97
+2025,12,Q4,Kharif / Rabi Transition,Telangana,Nizamabad,Chilli,221.18,581.91,2.63
+2022,12,Q4,Kharif / Rabi Transition,Karnataka,Bengaluru Rural,Sugarcane,473.99,37179.9,78.44
+2023,9,Q3,Kharif,Maharashtra,Nashik,Groundnut,563.94,1138.39,2.02
+2025,4,Q2,Late Rabi / Zaid,Gujarat,Surat,Millets,321.99,436.13,1.35
+2022,5,Q2,Late Rabi / Zaid,Tamil Nadu,Thanjavur,Pulses,539.77,534.94,0.99
+2023,2,Q1,Rabi / Late Rabi,Tamil Nadu,Madurai,Turmeric,183.12,1020.94,5.58
+2024,12,Q4,Kharif / Rabi Transition,Rajasthan,Udaipur,Soybean,82.49,134.64,1.63
+2022,1,Q1,Rabi / Late Rabi,West Bengal,Nadia,Wheat,235.13,663.2,2.82
+2025,12,Q4,Kharif / Rabi Transition,Gujarat,Surat,Cotton,572.68,1160.12,2.03
+2025,4,Q2,Late Rabi / Zaid,Rajasthan,Ajmer,Millets,115.47,159.88,1.38
+2023,12,Q4,Kharif / Rabi Transition,West Bengal,Nadia,Millets,537.17,1039.52,1.94
+2022,11,Q4,Kharif / Rabi Transition,Punjab,Jalandhar,Wheat,203.24,680.5,3.35
+2024,5,Q2,Late Rabi / Zaid,Gujarat,Rajkot,Sugarcane,74.79,5781.29,77.3
+2022,12,Q4,Kharif / Rabi Transition,Tamil Nadu,Thanjavur,Millets,91.2,179.02,1.96
+2022,9,Q3,Kharif,Karnataka,Tumakuru,Wheat,367.64,1114.28,3.03
+2025,10,Q4,Kharif / Rabi Transition,Karnataka,Mysuru,Cotton,310.43,590.05,1.9
+2022,3,Q1,Rabi / Late Rabi,West Bengal,Bankura,Maize,96.46,418.14,4.33
+2023,7,Q3,Kharif,West Bengal,Bardhaman,Millets,357.05,556.78,1.56
+2025,1,Q1,Rabi / Late Rabi,Rajasthan,Bikaner,Turmeric,448.61,2427.08,5.41
+2024,12,Q4,Kharif / Rabi Transition,Maharashtra,Pune,Rice,194.55,843.04,4.33
+2024,4,Q2,Late Rabi / Zaid,Tamil Nadu,Madurai,Millets,186.14,249.13,1.34
+2024,7,Q3,Kharif,Maharashtra,Pune,Wheat,81.42,284.22,3.49
+2023,1,Q1,Rabi / Late Rabi,Rajasthan,Udaipur,Millets,365.7,513.51,1.4
+2023,6,Q2,Late Rabi / Zaid,Uttar Pradesh,Prayagraj,Chilli,30.35,77.55,2.56
+2025,4,Q2,Late Rabi / Zaid,Uttar Pradesh,Kanpur,Soybean,154.93,237.17,1.53
+2025,11,Q4,Kharif / Rabi Transition,Uttar Pradesh,Varanasi,Soybean,259.29,403.23,1.56
+2024,12,Q4,Kharif / Rabi Transition,Rajasthan,Jaipur,Pulses,283.26,397.43,1.4
+2025,9,Q3,Kharif,Karnataka,Mysuru,Pulses,81.06,83.76,1.03
+2024,5,Q2,Late Rabi / Zaid,Punjab,Patiala,Wheat,498.31,1278.19,2.57
+2025,12,Q4,Kharif / Rabi Transition,West Bengal,Bardhaman,Chilli,185.14,446.09,2.41
+2022,7,Q3,Kharif,Telangana,Karimnagar,Rice,52.13,219.46,4.21
+2023,8,Q3,Kharif,Punjab,Ludhiana,Groundnut,248.31,585.18,2.36
+2024,9,Q3,Kharif,Rajasthan,Bikaner,Pulses,513.66,631.69,1.23
+2025,3,Q1,Rabi / Late Rabi,Maharashtra,Pune,Maize,351.31,1478.26,4.21
+2022,1,Q1,Rabi / Late Rabi,Karnataka,Mysuru,Sugarcane,323.78,19185.82,59.26
+2022,1,Q1,Rabi / Late Rabi,Andhra Pradesh,Nellore,Sugarcane,77.49,5919.5,76.39
+2025,3,Q1,Rabi / Late Rabi,West Bengal,Bankura,Millets,485.18,785.33,1.62
+2024,10,Q4,Kharif / Rabi Transition,Rajasthan,Udaipur,Soybean,330.92,584.11,1.77
+2025,11,Q4,Kharif / Rabi Transition,Telangana,Nalgonda,Groundnut,243.35,532.08,2.19
+2022,2,Q1,Rabi / Late Rabi,Karnataka,Mysuru,Sugarcane,261.8,21758.13,83.11
+2023,7,Q3,Kharif,Maharashtra,Nashik,Sugarcane,209.95,15764.07,75.08
+2022,4,Q2,Late Rabi / Zaid,Telangana,Khammam,Soybean,551.48,1057.4,1.92
+2023,6,Q2,Late Rabi / Zaid,West Bengal,Murshidabad,Groundnut,512.17,1046.17,2.04
+2024,7,Q3,Kharif,Karnataka,Tumakuru,Soybean,187.13,381.35,2.04
+2022,8,Q3,Kharif,Rajasthan,Jaipur,Turmeric,519.22,3108.29,5.99
+2024,2,Q1,Rabi / Late Rabi,West Bengal,Murshidabad,Chilli,69.01,131.07,1.9
+2022,12,Q4,Kharif / Rabi Transition,Uttar Pradesh,Varanasi,Millets,484.51,931.3,1.92
+2025,10,Q4,Kharif / Rabi Transition,Maharashtra,Kolhapur,Millets,166.96,233.48,1.4
+2022,7,Q3,Kharif,West Bengal,Bardhaman,Chilli,119.35,349.07,2.92
+2023,6,Q2,Late Rabi / Zaid,Andhra Pradesh,Krishna,Turmeric,463.08,2469.68,5.33
+2023,3,Q1,Rabi / Late Rabi,Gujarat,Surat,Chilli,560.12,1412.72,2.52
+2024,2,Q1,Rabi / Late Rabi,Uttar Pradesh,Lucknow,Groundnut,262.79,503.01,1.91
+2024,9,Q3,Kharif,Rajasthan,Kota,Cotton,541.05,1139.15,2.11
+2025,5,Q2,Late Rabi / Zaid,Rajasthan,Kota,Groundnut,111.41,226.01,2.03
+2025,7,Q3,Kharif,Tamil Nadu,Coimbatore,Sugarcane,242.33,21335.76,88.04
+2025,12,Q4,Kharif / Rabi Transition,Telangana,Karimnagar,Cotton,298.03,578.36,1.94
+2025,1,Q1,Rabi / Late Rabi,Uttar Pradesh,Varanasi,Turmeric,571.69,3290.49,5.76
+2025,8,Q3,Kharif,Karnataka,Tumakuru,Wheat,361.19,1184.79,3.28
+2022,2,Q1,Rabi / Late Rabi,Telangana,Karimnagar,Sugarcane,498.73,28969.31,58.09
+2023,6,Q2,Late Rabi / Zaid,West Bengal,Hooghly,Rice,552.7,2001.87,3.62
+2022,5,Q2,Late Rabi / Zaid,Tamil Nadu,Madurai,Millets,529.94,732.07,1.38
+2022,2,Q1,Rabi / Late Rabi,Uttar Pradesh,Prayagraj,Turmeric,406.1,2225.93,5.48
+2022,9,Q3,Kharif,West Bengal,Murshidabad,Pulses,36.82,40.32,1.09
+2025,10,Q4,Kharif / Rabi Transition,Maharashtra,Pune,Soybean,548.17,1008.81,1.84
+2022,1,Q1,Rabi / Late Rabi,Telangana,Nalgonda,Rice,49.96,140.65,2.82
+2025,3,Q1,Rabi / Late Rabi,West Bengal,Bankura,Cotton,53.19,108.13,2.03
+2025,2,Q1,Rabi / Late Rabi,Punjab,Jalandhar,Soybean,424.91,822.99,1.94
+2023,3,Q1,Rabi / Late Rabi,Maharashtra,Pune,Wheat,312.63,1142.91,3.66
+2024,2,Q1,Rabi / Late Rabi,Telangana,Karimnagar,Pulses,110.02,97.1,0.88
+2022,4,Q2,Late Rabi / Zaid,Andhra Pradesh,Anantapur,Wheat,588.52,1420.24,2.41
+2022,1,Q1,Rabi / Late Rabi,Uttar Pradesh,Agra,Chilli,44.56,103.12,2.31
+2023,3,Q1,Rabi / Late Rabi,Maharashtra,Kolhapur,Sugarcane,126.45,7538.2,59.61
+2023,7,Q3,Kharif,Andhra Pradesh,Krishna,Soybean,389.12,740.51,1.9
+2022,12,Q4,Kharif / Rabi Transition,Maharashtra,Pune,Groundnut,355.25,856.49,2.41
+2024,6,Q2,Late Rabi / Zaid,Tamil Nadu,Thanjavur,Millets,106.09,153.49,1.45
+2025,6,Q2,Late Rabi / Zaid,Rajasthan,Ajmer,Wheat,97.77,293.85,3.01
+2023,8,Q3,Kharif,Telangana,Warangal,Sugarcane,374.37,28221.04,75.38
+2022,5,Q2,Late Rabi / Zaid,West Bengal,Hooghly,Pulses,361.22,312.28,0.86
+2022,4,Q2,Late Rabi / Zaid,Karnataka,Tumakuru,Sugarcane,295.0,21738.65,73.69
+2023,7,Q3,Kharif,Andhra Pradesh,Krishna,Chilli,395.81,1047.07,2.65
+2023,3,Q1,Rabi / Late Rabi,Uttar Pradesh,Varanasi,Soybean,338.5,485.09,1.43
+2024,5,Q2,Late Rabi / Zaid,Gujarat,Vadodara,Millets,447.29,666.27,1.49
+2025,11,Q4,Kharif / Rabi Transition,Gujarat,Ahmedabad,Groundnut,321.76,626.01,1.95
+2024,11,Q4,Kharif / Rabi Transition,Karnataka,Mysuru,Sugarcane,87.2,6713.61,76.99
+2025,10,Q4,Kharif / Rabi Transition,Maharashtra,Solapur,Rice,182.75,746.17,4.08
+2024,4,Q2,Late Rabi / Zaid,Maharashtra,Pune,Rice,28.52,73.82,2.59
+2025,5,Q2,Late Rabi / Zaid,Uttar Pradesh,Varanasi,Sugarcane,109.1,6366.68,58.36
+2024,5,Q2,Late Rabi / Zaid,Rajasthan,Jaipur,Groundnut,597.37,1219.59,2.04
+2023,10,Q4,Kharif / Rabi Transition,West Bengal,Hooghly,Turmeric,429.14,2323.26,5.41
+2023,1,Q1,Rabi / Late Rabi,West Bengal,Murshidabad,Turmeric,324.55,1892.48,5.83
+2022,6,Q2,Late Rabi / Zaid,Karnataka,Dharwad,Pulses,593.7,524.8,0.88
+2025,12,Q4,Kharif / Rabi Transition,Karnataka,Tumakuru,Turmeric,279.98,1488.91,5.32
+2022,11,Q4,Kharif / Rabi Transition,Telangana,Nizamabad,Soybean,271.59,557.63,2.05
+2023,3,Q1,Rabi / Late Rabi,West Bengal,Bardhaman,Maize,45.9,149.07,3.25
+2023,3,Q1,Rabi / Late Rabi,West Bengal,Bardhaman,Groundnut,360.14,523.88,1.45
+2023,3,Q1,Rabi / Late Rabi,Andhra Pradesh,Anantapur,Pulses,389.8,410.98,1.05
+2024,10,Q4,Kharif / Rabi Transition,Punjab,Patiala,Soybean,53.7,82.07,1.53
+2025,5,Q2,Late Rabi / Zaid,Uttar Pradesh,Agra,Millets,299.89,458.51,1.53
+2025,5,Q2,Late Rabi / Zaid,Punjab,Bathinda,Groundnut,547.54,953.88,1.74
+2023,5,Q2,Late Rabi / Zaid,Telangana,Nalgonda,Chilli,328.22,640.69,1.95
+2023,12,Q4,Kharif / Rabi Transition,Maharashtra,Pune,Millets,385.88,573.04,1.49
+2023,3,Q1,Rabi / Late Rabi,Andhra Pradesh,Guntur,Maize,557.93,2392.31,4.29
+2023,2,Q1,Rabi / Late Rabi,Andhra Pradesh,Krishna,Chilli,24.24,58.84,2.43
+2024,8,Q3,Kharif,Telangana,Khammam,Turmeric,379.81,2568.9,6.76
+2025,8,Q3,Kharif,West Bengal,Bankura,Pulses,438.0,453.49,1.04
+2023,11,Q4,Kharif / Rabi Transition,Rajasthan,Udaipur,Rice,444.8,1485.39,3.34
+2024,12,Q4,Kharif / Rabi Transition,Telangana,Khammam,Turmeric,582.49,2797.84,4.8
+2025,9,Q3,Kharif,Telangana,Nizamabad,Millets,220.97,311.76,1.41
+2022,7,Q3,Kharif,Uttar Pradesh,Kanpur,Soybean,304.03,608.6,2.0
+2023,12,Q4,Kharif / Rabi Transition,Punjab,Patiala,Maize,480.34,2309.97,4.81
+2024,7,Q3,Kharif,Maharashtra,Nashik,Soybean,556.33,1108.01,1.99
+2022,5,Q2,Late Rabi / Zaid,Karnataka,Bengaluru Rural,Millets,83.38,126.5,1.52
+2024,8,Q3,Kharif,Andhra Pradesh,Kurnool,Soybean,521.96,821.74,1.57
+2023,1,Q1,Rabi / Late Rabi,Tamil Nadu,Tiruchirappalli,Pulses,380.7,388.25,1.02
+2022,12,Q4,Kharif / Rabi Transition,Karnataka,Belagavi,Groundnut,412.83,933.3,2.26
+2024,11,Q4,Kharif / Rabi Transition,Uttar Pradesh,Agra,Chilli,157.84,276.71,1.75
+2023,10,Q4,Kharif / Rabi Transition,Rajasthan,Ajmer,Pulses,193.39,167.54,0.87
+2022,4,Q2,Late Rabi / Zaid,Maharashtra,Nashik,Chilli,128.8,305.89,2.37
+2023,6,Q2,Late Rabi / Zaid,Punjab,Bathinda,Turmeric,488.31,3132.4,6.41
+2025,5,Q2,Late Rabi / Zaid,Rajasthan,Kota,Groundnut,353.43,528.69,1.5
+2023,6,Q2,Late Rabi / Zaid,Telangana,Warangal,Millets,308.21,443.38,1.44
+2022,1,Q1,Rabi / Late Rabi,Telangana,Nizamabad,Cotton,30.25,50.33,1.66
+2024,11,Q4,Kharif / Rabi Transition,Karnataka,Tumakuru,Cotton,263.82,409.51,1.55
+2024,7,Q3,Kharif,West Bengal,Murshidabad,Millets,540.26,756.64,1.4
+2023,11,Q4,Kharif / Rabi Transition,Karnataka,Belagavi,Pulses,327.13,256.29,0.78
+2024,8,Q3,Kharif,Karnataka,Belagavi,Rice,160.0,717.62,4.49
+2022,5,Q2,Late Rabi / Zaid,Karnataka,Bengaluru Rural,Pulses,184.28,196.71,1.07
+2024,10,Q4,Kharif / Rabi Transition,Karnataka,Dharwad,Chilli,296.23,831.96,2.81
+2024,4,Q2,Late Rabi / Zaid,Maharashtra,Nagpur,Soybean,543.48,801.73,1.48
+2022,7,Q3,Kharif,Maharashtra,Pune,Cotton,398.69,779.5,1.96
+2024,12,Q4,Kharif / Rabi Transition,Telangana,Khammam,Sugarcane,40.79,2140.87,52.49
+2023,1,Q1,Rabi / Late Rabi,Uttar Pradesh,Lucknow,Rice,58.01,191.82,3.31
+2024,10,Q4,Kharif / Rabi Transition,Karnataka,Mysuru,Cotton,49.56,84.4,1.7
+2025,1,Q1,Rabi / Late Rabi,Rajasthan,Kota,Pulses,140.07,161.32,1.15
+2023,3,Q1,Rabi / Late Rabi,Rajasthan,Ajmer,Sugarcane,20.96,1561.39,74.49
+2022,1,Q1,Rabi / Late Rabi,Maharashtra,Solapur,Wheat,303.91,770.6,2.54
+2023,7,Q3,Kharif,Gujarat,Surat,Soybean,507.9,922.54,1.82
+2024,3,Q1,Rabi / Late Rabi,Karnataka,Mysuru,Millets,416.29,769.53,1.85
+2023,3,Q1,Rabi / Late Rabi,Maharashtra,Kolhapur,Millets,48.17,65.18,1.35
+2022,2,Q1,Rabi / Late Rabi,Punjab,Bathinda,Chilli,100.16,243.6,2.43
+2022,12,Q4,Kharif / Rabi Transition,Andhra Pradesh,Anantapur,Maize,38.14,129.1,3.39
+2023,3,Q1,Rabi / Late Rabi,Uttar Pradesh,Varanasi,Rice,362.31,1041.97,2.88
+2022,4,Q2,Late Rabi / Zaid,Gujarat,Surat,Pulses,379.09,409.47,1.08
+2025,11,Q4,Kharif / Rabi Transition,Punjab,Bathinda,Cotton,552.9,943.56,1.71
+2024,11,Q4,Kharif / Rabi Transition,Karnataka,Tumakuru,Millets,229.69,334.24,1.46
+2024,10,Q4,Kharif / Rabi Transition,Telangana,Nizamabad,Wheat,145.49,510.38,3.51
+2023,10,Q4,Kharif / Rabi Transition,Rajasthan,Udaipur,Rice,37.3,114.24,3.06
+2024,2,Q1,Rabi / Late Rabi,Tamil Nadu,Coimbatore,Turmeric,430.69,2812.9,6.53
+2023,2,Q1,Rabi / Late Rabi,Uttar Pradesh,Prayagraj,Pulses,364.42,393.42,1.08
+2024,9,Q3,Kharif,Uttar Pradesh,Lucknow,Rice,314.23,1102.94,3.51
+2022,12,Q4,Kharif / Rabi Transition,Telangana,Nizamabad,Rice,595.99,2553.08,4.28
+2024,11,Q4,Kharif / Rabi Transition,Tamil Nadu,Coimbatore,Wheat,331.0,942.8,2.85
+2023,9,Q3,Kharif,Punjab,Ludhiana,Rice,364.85,1582.4,4.34
+2025,11,Q4,Kharif / Rabi Transition,Tamil Nadu,Salem,Maize,365.51,1719.04,4.7
+2025,11,Q4,Kharif / Rabi Transition,Andhra Pradesh,Nellore,Maize,374.25,1365.57,3.65
+2025,9,Q3,Kharif,Gujarat,Rajkot,Groundnut,348.82,779.5,2.23
+2025,2,Q1,Rabi / Late Rabi,Uttar Pradesh,Varanasi,Sugarcane,318.46,21305.77,66.9
+2023,7,Q3,Kharif,Andhra Pradesh,Kurnool,Sugarcane,74.56,5831.8,78.22
+2023,2,Q1,Rabi / Late Rabi,Maharashtra,Kolhapur,Turmeric,106.64,494.59,4.64
+2024,3,Q1,Rabi / Late Rabi,Karnataka,Bengaluru Rural,Millets,549.3,738.74,1.34
+2023,11,Q4,Kharif / Rabi Transition,Punjab,Amritsar,Soybean,529.45,921.41,1.74
+2022,9,Q3,Kharif,Maharashtra,Nagpur,Turmeric,474.12,3304.88,6.97
+2022,10,Q4,Kharif / Rabi Transition,Uttar Pradesh,Agra,Pulses,522.03,524.09,1.0
+2022,3,Q1,Rabi / Late Rabi,Gujarat,Ahmedabad,Sugarcane,33.42,2827.42,84.6
+2023,10,Q4,Kharif / Rabi Transition,Uttar Pradesh,Prayagraj,Turmeric,534.79,3046.43,5.7
+2023,8,Q3,Kharif,Rajasthan,Kota,Chilli,257.3,738.73,2.87
+2025,7,Q3,Kharif,Gujarat,Surat,Groundnut,134.11,305.21,2.28
+2025,2,Q1,Rabi / Late Rabi,Tamil Nadu,Thanjavur,Cotton,417.05,592.37,1.42
+2025,9,Q3,Kharif,Telangana,Warangal,Maize,77.38,340.41,4.4
+2023,4,Q2,Late Rabi / Zaid,Gujarat,Junagadh,Groundnut,127.74,233.69,1.83
+2023,6,Q2,Late Rabi / Zaid,Karnataka,Bengaluru Rural,Maize,46.2,151.36,3.28
+2022,8,Q3,Kharif,Andhra Pradesh,Nellore,Turmeric,84.2,499.46,5.93
+2023,4,Q2,Late Rabi / Zaid,Maharashtra,Pune,Soybean,528.49,850.88,1.61
+2024,12,Q4,Kharif / Rabi Transition,Telangana,Nalgonda,Cotton,61.66,123.56,2.0
+2023,3,Q1,Rabi / Late Rabi,West Bengal,Bankura,Chilli,76.25,141.92,1.86
+2023,7,Q3,Kharif,Uttar Pradesh,Varanasi,Groundnut,166.89,365.4,2.19
+2025,5,Q2,Late Rabi / Zaid,Telangana,Warangal,Chilli,446.38,1047.17,2.35
+2025,5,Q2,Late Rabi / Zaid,Punjab,Amritsar,Wheat,467.96,1663.08,3.55
+2025,5,Q2,Late Rabi / Zaid,Uttar Pradesh,Varanasi,Wheat,539.75,1324.34,2.45
+2022,11,Q4,Kharif / Rabi Transition,Tamil Nadu,Thanjavur,Chilli,259.87,677.74,2.61
+2022,11,Q4,Kharif / Rabi Transition,Telangana,Warangal,Turmeric,513.77,3369.28,6.56
+2024,3,Q1,Rabi / Late Rabi,Gujarat,Surat,Cotton,113.53,188.95,1.66
+2025,1,Q1,Rabi / Late Rabi,Karnataka,Bengaluru Rural,Soybean,320.24,656.48,2.05
+2023,7,Q3,Kharif,Maharashtra,Nagpur,Pulses,96.42,114.62,1.19
+2025,2,Q1,Rabi / Late Rabi,Maharashtra,Pune,Groundnut,572.86,1223.64,2.14
+2025,3,Q1,Rabi / Late Rabi,Tamil Nadu,Madurai,Wheat,37.43,129.83,3.47
+2025,1,Q1,Rabi / Late Rabi,Karnataka,Bengaluru Rural,Cotton,372.71,795.99,2.14
+2024,7,Q3,Kharif,West Bengal,Hooghly,Turmeric,593.39,3674.69,6.19
+2024,5,Q2,Late Rabi / Zaid,Telangana,Nalgonda,Groundnut,108.67,223.03,2.05
+2024,1,Q1,Rabi / Late Rabi,Rajasthan,Kota,Millets,480.79,960.93,2.0
+2025,8,Q3,Kharif,Tamil Nadu,Coimbatore,Soybean,142.93,266.24,1.86
+2023,8,Q3,Kharif,Gujarat,Surat,Soybean,596.15,1063.42,1.78
+2022,5,Q2,Late Rabi / Zaid,Andhra Pradesh,Nellore,Groundnut,94.84,176.47,1.86
+2023,5,Q2,Late Rabi / Zaid,Uttar Pradesh,Varanasi,Wheat,205.11,521.81,2.54
+2023,4,Q2,Late Rabi / Zaid,West Bengal,Murshidabad,Turmeric,367.82,1968.91,5.35
+2024,5,Q2,Late Rabi / Zaid,Rajasthan,Bikaner,Chilli,413.29,957.11,2.32
+2022,12,Q4,Kharif / Rabi Transition,Telangana,Karimnagar,Sugarcane,537.64,37020.81,68.86
+2022,4,Q2,Late Rabi / Zaid,Uttar Pradesh,Varanasi,Cotton,232.47,476.05,2.05
+2023,11,Q4,Kharif / Rabi Transition,West Bengal,Nadia,Chilli,437.47,1086.19,2.48
+2023,6,Q2,Late Rabi / Zaid,Uttar Pradesh,Prayagraj,Maize,218.57,779.88,3.57
+2023,4,Q2,Late Rabi / Zaid,Rajasthan,Ajmer,Wheat,73.2,234.34,3.2
+2024,8,Q3,Kharif,Telangana,Khammam,Cotton,209.4,498.55,2.38
+2025,12,Q4,Kharif / Rabi Transition,Andhra Pradesh,Anantapur,Pulses,163.07,160.99,0.99
+2025,4,Q2,Late Rabi / Zaid,Telangana,Warangal,Soybean,184.44,301.25,1.63
+2025,9,Q3,Kharif,Telangana,Nalgonda,Maize,334.41,1133.95,3.39
+2024,8,Q3,Kharif,Uttar Pradesh,Prayagraj,Soybean,382.78,784.43,2.05
+2025,7,Q3,Kharif,Karnataka,Dharwad,Sugarcane,417.55,33268.44,79.68
+2024,11,Q4,Kharif / Rabi Transition,Gujarat,Surat,Millets,277.49,495.79,1.79
+2025,4,Q2,Late Rabi / Zaid,Rajasthan,Bikaner,Cotton,335.84,640.54,1.91
+2025,5,Q2,Late Rabi / Zaid,Maharashtra,Kolhapur,Soybean,549.35,919.99,1.67
+2025,12,Q4,Kharif / Rabi Transition,Karnataka,Mysuru,Millets,452.1,720.11,1.59
+2022,6,Q2,Late Rabi / Zaid,Karnataka,Dharwad,Chilli,159.33,358.68,2.25
+2023,4,Q2,Late Rabi / Zaid,Maharashtra,Kolhapur,Maize,359.86,1330.18,3.7
+2024,10,Q4,Kharif / Rabi Transition,Karnataka,Mysuru,Cotton,117.27,225.66,1.92
+2023,6,Q2,Late Rabi / Zaid,Punjab,Ludhiana,Soybean,506.72,784.51,1.55
+2024,2,Q1,Rabi / Late Rabi,Rajasthan,Udaipur,Wheat,599.19,1669.02,2.79
+2022,1,Q1,Rabi / Late Rabi,Tamil Nadu,Tiruchirappalli,Sugarcane,379.41,24158.05,63.67
+2024,1,Q1,Rabi / Late Rabi,Karnataka,Tumakuru,Millets,478.63,756.18,1.58
+2025,3,Q1,Rabi / Late Rabi,Telangana,Karimnagar,Turmeric,84.87,370.98,4.37
+2022,6,Q2,Late Rabi / Zaid,Gujarat,Ahmedabad,Groundnut,310.44,661.96,2.13
+2024,1,Q1,Rabi / Late Rabi,Gujarat,Vadodara,Millets,599.66,932.54,1.56
+2024,9,Q3,Kharif,Telangana,Warangal,Wheat,204.63,796.0,3.89
+2023,3,Q1,Rabi / Late Rabi,West Bengal,Bardhaman,Rice,409.91,1321.39,3.22
+2024,10,Q4,Kharif / Rabi Transition,Tamil Nadu,Salem,Pulses,261.67,322.62,1.23
+2024,9,Q3,Kharif,Punjab,Amritsar,Soybean,304.93,544.89,1.79
+2024,11,Q4,Kharif / Rabi Transition,Karnataka,Bengaluru Rural,Millets,109.04,185.32,1.7
+2022,7,Q3,Kharif,Andhra Pradesh,Guntur,Rice,20.3,76.37,3.76
+2022,1,Q1,Rabi / Late Rabi,Punjab,Bathinda,Cotton,497.41,915.01,1.84
+2022,1,Q1,Rabi / Late Rabi,Rajasthan,Jaipur,Pulses,497.41,518.94,1.04
+2022,2,Q1,Rabi / Late Rabi,Maharashtra,Solapur,Sugarcane,447.92,30959.48,69.12
+2025,3,Q1,Rabi / Late Rabi,Tamil Nadu,Thanjavur,Groundnut,455.15,1133.84,2.49
+2023,3,Q1,Rabi / Late Rabi,Tamil Nadu,Thanjavur,Chilli,455.86,1162.78,2.55
+2022,5,Q2,Late Rabi / Zaid,Karnataka,Dharwad,Wheat,121.7,406.43,3.34
+2024,12,Q4,Kharif / Rabi Transition,Andhra Pradesh,Guntur,Pulses,399.05,484.49,1.21
+2023,3,Q1,Rabi / Late Rabi,Telangana,Nalgonda,Pulses,585.85,442.01,0.75
+2024,3,Q1,Rabi / Late Rabi,Maharashtra,Pune,Groundnut,187.67,314.94,1.68
+2024,9,Q3,Kharif,Rajasthan,Jaipur,Chilli,500.56,1557.19,3.11
+2024,1,Q1,Rabi / Late Rabi,Maharashtra,Pune,Millets,301.99,466.74,1.55
+2023,4,Q2,Late Rabi / Zaid,Rajasthan,Kota,Soybean,499.43,703.48,1.41
+2025,4,Q2,Late Rabi / Zaid,Telangana,Nizamabad,Wheat,202.55,662.78,3.27
+2024,11,Q4,Kharif / Rabi Transition,Gujarat,Vadodara,Rice,20.62,66.98,3.25
+2025,8,Q3,Kharif,Gujarat,Junagadh,Soybean,536.35,1152.34,2.15
+2023,11,Q4,Kharif / Rabi Transition,Telangana,Nalgonda,Millets,54.5,109.18,2.0
+2023,3,Q1,Rabi / Late Rabi,Maharashtra,Nagpur,Cotton,144.17,233.66,1.62
+2022,2,Q1,Rabi / Late Rabi,Rajasthan,Ajmer,Sugarcane,122.16,8275.1,67.74
+2022,4,Q2,Late Rabi / Zaid,Rajasthan,Bikaner,Cotton,52.06,118.08,2.27
+2023,12,Q4,Kharif / Rabi Transition,Tamil Nadu,Thanjavur,Chilli,139.13,333.14,2.39
+2024,2,Q1,Rabi / Late Rabi,Andhra Pradesh,Nellore,Soybean,86.89,104.88,1.21
+2022,3,Q1,Rabi / Late Rabi,Telangana,Karimnagar,Pulses,457.48,571.1,1.25
+2022,12,Q4,Kharif / Rabi Transition,Rajasthan,Ajmer,Sugarcane,252.73,19591.93,77.52
+2025,2,Q1,Rabi / Late Rabi,Andhra Pradesh,Krishna,Chilli,487.59,1069.64,2.19
+2023,6,Q2,Late Rabi / Zaid,Punjab,Jalandhar,Groundnut,583.11,1139.28,1.95
+2023,10,Q4,Kharif / Rabi Transition,Maharashtra,Solapur,Chilli,94.27,246.26,2.61
+2025,2,Q1,Rabi / Late Rabi,Karnataka,Bengaluru Rural,Soybean,361.81,727.04,2.01
+2023,6,Q2,Late Rabi / Zaid,Punjab,Bathinda,Sugarcane,387.23,23597.0,60.94
+2024,5,Q2,Late Rabi / Zaid,Punjab,Jalandhar,Soybean,281.61,527.58,1.87
+2023,4,Q2,Late Rabi / Zaid,Tamil Nadu,Thanjavur,Turmeric,341.55,1586.57,4.65
+2022,5,Q2,Late Rabi / Zaid,West Bengal,Nadia,Groundnut,116.32,254.02,2.18
+2023,11,Q4,Kharif / Rabi Transition,Andhra Pradesh,Nellore,Maize,346.35,1439.99,4.16
+2024,10,Q4,Kharif / Rabi Transition,Gujarat,Rajkot,Millets,366.49,639.88,1.75
+2022,8,Q3,Kharif,West Bengal,Bankura,Millets,247.64,445.66,1.8
+2025,1,Q1,Rabi / Late Rabi,West Bengal,Hooghly,Chilli,414.64,1018.66,2.46
+2022,5,Q2,Late Rabi / Zaid,Andhra Pradesh,Anantapur,Soybean,514.24,592.98,1.15
+2023,1,Q1,Rabi / Late Rabi,Karnataka,Belagavi,Chilli,211.82,496.78,2.35
+2023,11,Q4,Kharif / Rabi Transition,Uttar Pradesh,Prayagraj,Chilli,176.8,410.45,2.32
+2022,6,Q2,Late Rabi / Zaid,Maharashtra,Kolhapur,Maize,579.94,1737.96,3.0
+2025,11,Q4,Kharif / Rabi Transition,Gujarat,Vadodara,Maize,364.68,1534.69,4.21
+2022,2,Q1,Rabi / Late Rabi,Gujarat,Rajkot,Sugarcane,299.42,19908.66,66.49
+2025,9,Q3,Kharif,Punjab,Bathinda,Chilli,266.49,477.53,1.79
+2022,2,Q1,Rabi / Late Rabi,Telangana,Karimnagar,Pulses,505.88,572.31,1.13
+2023,9,Q3,Kharif,Uttar Pradesh,Varanasi,Pulses,33.9,41.96,1.24
+2023,9,Q3,Kharif,Gujarat,Surat,Chilli,407.63,1053.97,2.59
+2024,2,Q1,Rabi / Late Rabi,Telangana,Khammam,Rice,287.8,1110.21,3.86
+2023,2,Q1,Rabi / Late Rabi,West Bengal,Nadia,Chilli,219.6,448.53,2.04
+2025,3,Q1,Rabi / Late Rabi,Telangana,Karimnagar,Sugarcane,489.2,41200.3,84.22
+2024,8,Q3,Kharif,Karnataka,Bengaluru Rural,Millets,387.86,610.8,1.57
+2023,5,Q2,Late Rabi / Zaid,Punjab,Ludhiana,Rice,330.07,998.54,3.03
+2024,1,Q1,Rabi / Late Rabi,Maharashtra,Solapur,Maize,195.02,773.12,3.96
+2022,4,Q2,Late Rabi / Zaid,Uttar Pradesh,Kanpur,Millets,505.74,778.69,1.54
+2025,2,Q1,Rabi / Late Rabi,Andhra Pradesh,Nellore,Turmeric,551.13,2821.33,5.12
+2023,10,Q4,Kharif / Rabi Transition,Gujarat,Vadodara,Sugarcane,56.61,3217.77,56.84
+2025,3,Q1,Rabi / Late Rabi,Karnataka,Mysuru,Groundnut,579.34,1386.25,2.39
+2025,2,Q1,Rabi / Late Rabi,Karnataka,Dharwad,Turmeric,501.41,2976.98,5.94
+2023,12,Q4,Kharif / Rabi Transition,Rajasthan,Bikaner,Chilli,481.56,1255.98,2.61
+2024,12,Q4,Kharif / Rabi Transition,Telangana,Nizamabad,Pulses,583.65,749.31,1.28
+2023,6,Q2,Late Rabi / Zaid,Uttar Pradesh,Agra,Pulses,229.73,235.34,1.02
+2022,9,Q3,Kharif,Tamil Nadu,Coimbatore,Rice,472.32,1741.15,3.69
+2025,8,Q3,Kharif,Telangana,Nalgonda,Rice,111.36,362.0,3.25
+2025,10,Q4,Kharif / Rabi Transition,Andhra Pradesh,Guntur,Maize,319.14,1425.01,4.47
+2022,3,Q1,Rabi / Late Rabi,Punjab,Jalandhar,Chilli,109.09,241.13,2.21
+2022,2,Q1,Rabi / Late Rabi,Andhra Pradesh,Anantapur,Chilli,549.22,1394.86,2.54
+2025,3,Q1,Rabi / Late Rabi,Rajasthan,Udaipur,Groundnut,378.32,629.1,1.66
+2025,2,Q1,Rabi / Late Rabi,Punjab,Bathinda,Cotton,72.54,171.94,2.37
+2024,12,Q4,Kharif / Rabi Transition,Maharashtra,Nagpur,Pulses,467.05,511.12,1.09
+2022,8,Q3,Kharif,Tamil Nadu,Madurai,Cotton,398.85,735.56,1.84
+2025,3,Q1,Rabi / Late Rabi,Telangana,Karimnagar,Soybean,117.95,189.99,1.61
+2022,10,Q4,Kharif / Rabi Transition,Uttar Pradesh,Varanasi,Wheat,308.64,1035.48,3.35
+2025,6,Q2,Late Rabi / Zaid,Andhra Pradesh,Krishna,Cotton,302.04,605.15,2.0
+2023,12,Q4,Kharif / Rabi Transition,West Bengal,Bankura,Rice,363.91,1649.26,4.53
+2024,1,Q1,Rabi / Late Rabi,Uttar Pradesh,Varanasi,Chilli,292.02,661.05,2.26
+2023,9,Q3,Kharif,West Bengal,Nadia,Rice,496.88,2015.35,4.06
+2025,6,Q2,Late Rabi / Zaid,Uttar Pradesh,Varanasi,Groundnut,516.61,1009.9,1.95
+2023,6,Q2,Late Rabi / Zaid,Rajasthan,Kota,Turmeric,409.68,1877.05,4.58
+2024,6,Q2,Late Rabi / Zaid,Uttar Pradesh,Kanpur,Chilli,313.34,575.77,1.84
+2023,7,Q3,Kharif,Punjab,Patiala,Maize,452.22,2026.79,4.48
+2023,8,Q3,Kharif,Tamil Nadu,Coimbatore,Wheat,538.92,1828.82,3.39
+2022,2,Q1,Rabi / Late Rabi,Uttar Pradesh,Agra,Millets,109.57,207.69,1.9
+2023,7,Q3,Kharif,Tamil Nadu,Thanjavur,Maize,461.12,2218.26,4.81
+2022,10,Q4,Kharif / Rabi Transition,Punjab,Jalandhar,Cotton,297.47,598.77,2.01
+2022,4,Q2,Late Rabi / Zaid,Tamil Nadu,Thanjavur,Sugarcane,339.14,18787.58,55.4
+2022,6,Q2,Late Rabi / Zaid,Telangana,Warangal,Groundnut,473.68,777.87,1.64
+2022,6,Q2,Late Rabi / Zaid,Telangana,Nalgonda,Sugarcane,159.64,12057.81,75.53
+2022,3,Q1,Rabi / Late Rabi,Punjab,Ludhiana,Groundnut,247.39,377.76,1.53
+2022,4,Q2,Late Rabi / Zaid,West Bengal,Murshidabad,Maize,95.92,387.68,4.04
+2023,11,Q4,Kharif / Rabi Transition,Karnataka,Dharwad,Sugarcane,156.88,11478.35,73.17
+2023,6,Q2,Late Rabi / Zaid,Andhra Pradesh,Nellore,Chilli,522.96,963.72,1.84
+2024,6,Q2,Late Rabi / Zaid,Rajasthan,Ajmer,Pulses,546.99,522.91,0.96
+2025,1,Q1,Rabi / Late Rabi,Tamil Nadu,Madurai,Turmeric,296.78,1720.55,5.8
+2023,6,Q2,Late Rabi / Zaid,Andhra Pradesh,Krishna,Chilli,340.25,637.13,1.87
+2024,3,Q1,Rabi / Late Rabi,West Bengal,Bardhaman,Maize,511.75,1821.99,3.56
+2025,2,Q1,Rabi / Late Rabi,Uttar Pradesh,Varanasi,Pulses,202.32,224.43,1.11
+2025,8,Q3,Kharif,Uttar Pradesh,Kanpur,Chilli,219.89,519.09,2.36
+2023,3,Q1,Rabi / Late Rabi,West Bengal,Murshidabad,Wheat,133.21,380.69,2.86
+2025,5,Q2,Late Rabi / Zaid,Rajasthan,Bikaner,Rice,415.17,1313.5,3.16
+2022,3,Q1,Rabi / Late Rabi,Punjab,Bathinda,Soybean,173.53,275.22,1.59
+2023,9,Q3,Kharif,Uttar Pradesh,Lucknow,Millets,156.45,251.28,1.61
+2025,7,Q3,Kharif,Punjab,Amritsar,Maize,269.38,982.47,3.65
+2025,10,Q4,Kharif / Rabi Transition,Rajasthan,Kota,Chilli,239.42,485.87,2.03
+2022,9,Q3,Kharif,Uttar Pradesh,Prayagraj,Rice,351.28,1086.98,3.09
+2022,3,Q1,Rabi / Late Rabi,Punjab,Ludhiana,Pulses,489.77,482.52,0.99
+2023,5,Q2,Late Rabi / Zaid,Gujarat,Ahmedabad,Soybean,235.5,413.61,1.76
+2024,5,Q2,Late Rabi / Zaid,Telangana,Warangal,Sugarcane,519.85,32719.24,62.94
+2024,2,Q1,Rabi / Late Rabi,Maharashtra,Kolhapur,Millets,258.87,421.86,1.63
+2022,3,Q1,Rabi / Late Rabi,Karnataka,Tumakuru,Millets,457.65,817.12,1.79
+2023,2,Q1,Rabi / Late Rabi,Uttar Pradesh,Agra,Maize,127.52,597.58,4.69
+2022,10,Q4,Kharif / Rabi Transition,Karnataka,Mysuru,Maize,485.58,2099.55,4.32
+2023,2,Q1,Rabi / Late Rabi,West Bengal,Murshidabad,Maize,98.32,362.25,3.68
+2025,3,Q1,Rabi / Late Rabi,Gujarat,Surat,Sugarcane,251.53,15648.79,62.21
+2022,10,Q4,Kharif / Rabi Transition,Punjab,Ludhiana,Turmeric,474.09,3027.46,6.39
+2024,11,Q4,Kharif / Rabi Transition,Tamil Nadu,Tiruchirappalli,Maize,152.04,663.89,4.37
+2025,7,Q3,Kharif,Punjab,Jalandhar,Cotton,378.97,790.26,2.09
+2022,10,Q4,Kharif / Rabi Transition,Rajasthan,Jaipur,Wheat,442.46,1609.65,3.64
+2025,3,Q1,Rabi / Late Rabi,West Bengal,Bardhaman,Groundnut,451.97,987.45,2.18
+2024,4,Q2,Late Rabi / Zaid,Telangana,Khammam,Sugarcane,158.24,10261.71,64.85
+2024,7,Q3,Kharif,Telangana,Khammam,Chilli,249.16,596.01,2.39
+2025,3,Q1,Rabi / Late Rabi,West Bengal,Bankura,Soybean,413.22,668.49,1.62
+2022,5,Q2,Late Rabi / Zaid,Uttar Pradesh,Varanasi,Soybean,577.16,991.2,1.72
+2022,12,Q4,Kharif / Rabi Transition,Punjab,Jalandhar,Sugarcane,390.17,33751.9,86.51
+2025,3,Q1,Rabi / Late Rabi,Tamil Nadu,Coimbatore,Wheat,259.18,812.99,3.14
+2024,10,Q4,Kharif / Rabi Transition,Andhra Pradesh,Guntur,Chilli,588.39,1463.28,2.49
+2023,3,Q1,Rabi / Late Rabi,Tamil Nadu,Salem,Soybean,215.38,402.26,1.87
+2025,10,Q4,Kharif / Rabi Transition,Karnataka,Dharwad,Millets,147.69,211.95,1.44
+2024,8,Q3,Kharif,Andhra Pradesh,Guntur,Groundnut,52.02,126.37,2.43
+2025,1,Q1,Rabi / Late Rabi,Punjab,Jalandhar,Pulses,568.19,572.4,1.01
+2024,7,Q3,Kharif,Tamil Nadu,Thanjavur,Maize,522.63,2177.44,4.17
+2024,7,Q3,Kharif,Karnataka,Mysuru,Sugarcane,162.51,9913.63,61.0
+2022,5,Q2,Late Rabi / Zaid,Uttar Pradesh,Agra,Millets,431.81,647.35,1.5
+2025,7,Q3,Kharif,Tamil Nadu,Salem,Wheat,280.73,998.21,3.56
+2022,1,Q1,Rabi / Late Rabi,Maharashtra,Nashik,Pulses,490.82,381.66,0.78
+2022,2,Q1,Rabi / Late Rabi,West Bengal,Hooghly,Maize,543.68,2028.38,3.73
+2023,10,Q4,Kharif / Rabi Transition,West Bengal,Bankura,Wheat,142.83,523.64,3.67
+2023,1,Q1,Rabi / Late Rabi,Telangana,Warangal,Rice,62.95,237.23,3.77
+2025,9,Q3,Kharif,West Bengal,Hooghly,Chilli,469.16,1221.13,2.6
+2023,8,Q3,Kharif,Maharashtra,Solapur,Sugarcane,433.39,30883.94,71.26
+2023,3,Q1,Rabi / Late Rabi,Gujarat,Vadodara,Groundnut,118.43,219.26,1.85
+2023,2,Q1,Rabi / Late Rabi,Uttar Pradesh,Kanpur,Soybean,508.4,710.94,1.4
+2024,8,Q3,Kharif,Karnataka,Tumakuru,Pulses,65.09,80.02,1.23
+2025,3,Q1,Rabi / Late Rabi,Karnataka,Mysuru,Sugarcane,547.68,34551.21,63.09
+2024,3,Q1,Rabi / Late Rabi,Rajasthan,Bikaner,Cotton,341.49,768.99,2.25
+2022,8,Q3,Kharif,Maharashtra,Kolhapur,Millets,422.25,666.61,1.58
+2024,8,Q3,Kharif,Telangana,Karimnagar,Rice,279.17,1127.35,4.04
+2025,3,Q1,Rabi / Late Rabi,Maharashtra,Pune,Cotton,450.89,793.15,1.76
+2025,12,Q4,Kharif / Rabi Transition,Maharashtra,Pune,Groundnut,309.53,750.34,2.42
+2025,6,Q2,Late Rabi / Zaid,Uttar Pradesh,Prayagraj,Millets,369.16,647.05,1.75
+2022,5,Q2,Late Rabi / Zaid,Gujarat,Ahmedabad,Groundnut,299.32,504.11,1.68
+2024,6,Q2,Late Rabi / Zaid,Tamil Nadu,Madurai,Millets,281.33,430.41,1.53
+2022,2,Q1,Rabi / Late Rabi,West Bengal,Hooghly,Wheat,20.33,65.89,3.24
+2024,9,Q3,Kharif,Tamil Nadu,Salem,Turmeric,350.59,2048.24,5.84
+2025,12,Q4,Kharif / Rabi Transition,Andhra Pradesh,Anantapur,Wheat,383.45,1316.73,3.43
+2023,5,Q2,Late Rabi / Zaid,Tamil Nadu,Salem,Cotton,153.79,285.55,1.86
+2024,2,Q1,Rabi / Late Rabi,Uttar Pradesh,Prayagraj,Soybean,512.84,650.09,1.27
+2024,4,Q2,Late Rabi / Zaid,Punjab,Amritsar,Cotton,172.47,283.31,1.64
+2025,1,Q1,Rabi / Late Rabi,Karnataka,Dharwad,Millets,325.53,494.13,1.52
+2023,12,Q4,Kharif / Rabi Transition,Uttar Pradesh,Prayagraj,Cotton,326.55,567.36,1.74
+2023,12,Q4,Kharif / Rabi Transition,Karnataka,Mysuru,Sugarcane,591.66,37890.31,64.04
+2024,10,Q4,Kharif / Rabi Transition,West Bengal,Bankura,Millets,206.09,352.74,1.71
+2024,3,Q1,Rabi / Late Rabi,Karnataka,Bengaluru Rural,Groundnut,389.27,775.74,1.99
+2025,5,Q2,Late Rabi / Zaid,Rajasthan,Udaipur,Sugarcane,93.79,6732.55,71.78
+2025,12,Q4,Kharif / Rabi Transition,Tamil Nadu,Madurai,Sugarcane,152.16,10906.01,71.67
+2022,1,Q1,Rabi / Late Rabi,West Bengal,Hooghly,Millets,122.66,197.78,1.61
+2023,9,Q3,Kharif,Tamil Nadu,Tiruchirappalli,Rice,51.86,196.47,3.79
+2022,11,Q4,Kharif / Rabi Transition,Punjab,Ludhiana,Wheat,371.81,1307.19,3.52
+2023,5,Q2,Late Rabi / Zaid,Telangana,Khammam,Rice,485.6,1761.85,3.63
+2024,3,Q1,Rabi / Late Rabi,Telangana,Warangal,Chilli,338.71,819.63,2.42
+2022,10,Q4,Kharif / Rabi Transition,West Bengal,Bankura,Turmeric,440.39,2123.44,4.82
+2025,6,Q2,Late Rabi / Zaid,West Bengal,Bankura,Chilli,296.8,777.17,2.62
+2022,9,Q3,Kharif,Tamil Nadu,Salem,Rice,224.28,873.73,3.9
+2023,6,Q2,Late Rabi / Zaid,Tamil Nadu,Coimbatore,Groundnut,374.03,741.44,1.98
+2025,3,Q1,Rabi / Late Rabi,Rajasthan,Ajmer,Turmeric,79.62,388.0,4.87
+2024,3,Q1,Rabi / Late Rabi,Rajasthan,Udaipur,Wheat,149.68,380.25,2.54
+2023,1,Q1,Rabi / Late Rabi,Andhra Pradesh,Anantapur,Wheat,498.16,1456.14,2.92
+2024,12,Q4,Kharif / Rabi Transition,Maharashtra,Nashik,Groundnut,556.48,1029.18,1.85
+2022,11,Q4,Kharif / Rabi Transition,Andhra Pradesh,Krishna,Soybean,582.72,1062.2,1.82
+2022,7,Q3,Kharif,Karnataka,Tumakuru,Soybean,512.88,1066.19,2.08
+2024,6,Q2,Late Rabi / Zaid,Andhra Pradesh,Nellore,Sugarcane,351.67,21710.27,61.73
+2024,1,Q1,Rabi / Late Rabi,Rajasthan,Udaipur,Turmeric,512.41,3143.7,6.14
+2024,7,Q3,Kharif,Uttar Pradesh,Varanasi,Cotton,582.29,1059.81,1.82
+2025,3,Q1,Rabi / Late Rabi,Andhra Pradesh,Guntur,Sugarcane,289.07,17734.22,61.35
+2024,2,Q1,Rabi / Late Rabi,Karnataka,Belagavi,Maize,518.55,2075.04,4.0
+2025,3,Q1,Rabi / Late Rabi,Telangana,Nalgonda,Chilli,557.47,1326.39,2.38
+2024,8,Q3,Kharif,Rajasthan,Jaipur,Millets,107.35,148.34,1.38
+2025,5,Q2,Late Rabi / Zaid,Rajasthan,Udaipur,Cotton,295.68,520.65,1.76
+2023,7,Q3,Kharif,Andhra Pradesh,Anantapur,Cotton,510.51,1072.63,2.1
+2022,6,Q2,Late Rabi / Zaid,Tamil Nadu,Tiruchirappalli,Soybean,397.46,574.11,1.44
+2025,9,Q3,Kharif,West Bengal,Nadia,Groundnut,102.15,225.6,2.21
+2022,1,Q1,Rabi / Late Rabi,Telangana,Khammam,Groundnut,101.08,197.06,1.95
+2023,7,Q3,Kharif,Karnataka,Dharwad,Groundnut,182.19,418.01,2.29
+2023,5,Q2,Late Rabi / Zaid,Rajasthan,Udaipur,Cotton,83.03,149.25,1.8
+2022,5,Q2,Late Rabi / Zaid,Rajasthan,Ajmer,Groundnut,248.56,445.11,1.79
+2025,7,Q3,Kharif,Andhra Pradesh,Guntur,Maize,32.66,147.81,4.53
+2023,11,Q4,Kharif / Rabi Transition,Gujarat,Vadodara,Sugarcane,78.17,5837.9,74.68
+2023,1,Q1,Rabi / Late Rabi,Punjab,Jalandhar,Millets,463.03,760.88,1.64
+2025,7,Q3,Kharif,Rajasthan,Udaipur,Chilli,558.91,1805.1,3.23
+2023,6,Q2,Late Rabi / Zaid,Uttar Pradesh,Lucknow,Millets,105.11,126.37,1.2
+2025,3,Q1,Rabi / Late Rabi,Gujarat,Ahmedabad,Rice,282.45,1204.96,4.27
+2022,6,Q2,Late Rabi / Zaid,Gujarat,Rajkot,Wheat,295.43,868.59,2.94
+2025,12,Q4,Kharif / Rabi Transition,West Bengal,Murshidabad,Maize,312.36,1204.81,3.86
+2022,12,Q4,Kharif / Rabi Transition,Gujarat,Surat,Soybean,583.26,1026.83,1.76
+2024,9,Q3,Kharif,Gujarat,Junagadh,Pulses,279.99,353.52,1.26
+2025,5,Q2,Late Rabi / Zaid,Maharashtra,Solapur,Cotton,586.39,959.03,1.64
+2023,3,Q1,Rabi / Late Rabi,Gujarat,Vadodara,Rice,247.27,1003.92,4.06
+2023,3,Q1,Rabi / Late Rabi,Uttar Pradesh,Varanasi,Groundnut,172.82,395.85,2.29
+2023,4,Q2,Late Rabi / Zaid,Rajasthan,Ajmer,Turmeric,290.58,1205.84,4.15
+2022,7,Q3,Kharif,Telangana,Nalgonda,Maize,542.05,2100.72,3.88
+2022,7,Q3,Kharif,Karnataka,Dharwad,Groundnut,91.88,274.54,2.99
+2023,2,Q1,Rabi / Late Rabi,Rajasthan,Udaipur,Cotton,563.41,816.53,1.45
+2024,5,Q2,Late Rabi / Zaid,Punjab,Ludhiana,Turmeric,595.83,3692.21,6.2
+2022,7,Q3,Kharif,Gujarat,Ahmedabad,Pulses,123.19,162.03,1.32
+2022,1,Q1,Rabi / Late Rabi,Gujarat,Rajkot,Millets,173.45,260.58,1.5
+2025,3,Q1,Rabi / Late Rabi,West Bengal,Bardhaman,Cotton,39.03,67.57,1.73
+2022,11,Q4,Kharif / Rabi Transition,Karnataka,Mysuru,Sugarcane,243.4,12970.67,53.29
+2023,2,Q1,Rabi / Late Rabi,Tamil Nadu,Thanjavur,Chilli,137.23,329.03,2.4
+2025,5,Q2,Late Rabi / Zaid,Andhra Pradesh,Krishna,Millets,312.45,431.85,1.38
+2022,10,Q4,Kharif / Rabi Transition,West Bengal,Nadia,Rice,509.68,2006.17,3.94
+2023,2,Q1,Rabi / Late Rabi,Uttar Pradesh,Lucknow,Soybean,487.71,899.17,1.84
+2023,2,Q1,Rabi / Late Rabi,Andhra Pradesh,Nellore,Millets,466.65,578.09,1.24
+2024,2,Q1,Rabi / Late Rabi,West Bengal,Nadia,Rice,466.71,1629.05,3.49
+2024,11,Q4,Kharif / Rabi Transition,Punjab,Bathinda,Cotton,180.04,364.95,2.03
+2022,8,Q3,Kharif,Andhra Pradesh,Nellore,Sugarcane,173.82,13855.34,79.71
+2022,11,Q4,Kharif / Rabi Transition,Punjab,Patiala,Maize,538.37,2456.09,4.56
+2023,9,Q3,Kharif,Karnataka,Dharwad,Groundnut,262.29,599.35,2.29
+2022,2,Q1,Rabi / Late Rabi,Tamil Nadu,Madurai,Soybean,348.16,610.03,1.75
+2025,12,Q4,Kharif / Rabi Transition,Tamil Nadu,Madurai,Maize,582.47,2327.55,4.0
+2024,11,Q4,Kharif / Rabi Transition,Maharashtra,Solapur,Wheat,325.35,1167.67,3.59
+2025,4,Q2,Late Rabi / Zaid,Telangana,Nizamabad,Chilli,172.8,365.01,2.11
+2023,7,Q3,Kharif,West Bengal,Bardhaman,Sugarcane,54.13,3663.6,67.68
+2025,1,Q1,Rabi / Late Rabi,Uttar Pradesh,Lucknow,Rice,317.1,1171.7,3.7
+2023,2,Q1,Rabi / Late Rabi,Andhra Pradesh,Kurnool,Sugarcane,538.94,39691.88,73.65
+2023,2,Q1,Rabi / Late Rabi,West Bengal,Nadia,Chilli,436.48,933.09,2.14
+2024,2,Q1,Rabi / Late Rabi,Maharashtra,Pune,Turmeric,284.1,1775.27,6.25
+2023,10,Q4,Kharif / Rabi Transition,West Bengal,Nadia,Millets,70.9,154.0,2.17
+2024,12,Q4,Kharif / Rabi Transition,Gujarat,Junagadh,Cotton,226.0,382.46,1.69
+2023,4,Q2,Late Rabi / Zaid,Tamil Nadu,Salem,Maize,541.06,2054.64,3.8
+2024,1,Q1,Rabi / Late Rabi,Maharashtra,Kolhapur,Chilli,399.16,1182.67,2.96
+2024,6,Q2,Late Rabi / Zaid,Andhra Pradesh,Krishna,Wheat,570.91,1299.19,2.28
+2023,2,Q1,Rabi / Late Rabi,Maharashtra,Solapur,Pulses,233.64,268.79,1.15
+2023,11,Q4,Kharif / Rabi Transition,Tamil Nadu,Madurai,Rice,233.95,910.72,3.89
+2022,3,Q1,Rabi / Late Rabi,Rajasthan,Kota,Turmeric,383.63,2013.29,5.25
+2023,9,Q3,Kharif,Karnataka,Mysuru,Groundnut,467.68,1071.4,2.29
+2023,12,Q4,Kharif / Rabi Transition,Karnataka,Belagavi,Cotton,547.68,1116.05,2.04
+2022,9,Q3,Kharif,Gujarat,Rajkot,Sugarcane,425.02,35628.8,83.83
+2022,2,Q1,Rabi / Late Rabi,Punjab,Patiala,Sugarcane,93.41,6416.77,68.69
+2024,1,Q1,Rabi / Late Rabi,Gujarat,Ahmedabad,Turmeric,524.23,2857.67,5.45
+2023,10,Q4,Kharif / Rabi Transition,West Bengal,Murshidabad,Chilli,524.05,1318.24,2.52
+2024,9,Q3,Kharif,Punjab,Ludhiana,Maize,519.0,2368.94,4.56
+2022,3,Q1,Rabi / Late Rabi,Maharashtra,Nagpur,Pulses,428.19,409.39,0.96
+2022,6,Q2,Late Rabi / Zaid,Tamil Nadu,Salem,Pulses,463.24,413.61,0.89
+2022,12,Q4,Kharif / Rabi Transition,Karnataka,Mysuru,Wheat,374.1,1356.47,3.63
+2023,9,Q3,Kharif,Uttar Pradesh,Varanasi,Rice,442.52,1665.85,3.76
+2025,9,Q3,Kharif,Punjab,Ludhiana,Millets,458.77,852.22,1.86
+2023,11,Q4,Kharif / Rabi Transition,West Bengal,Nadia,Sugarcane,208.29,15452.78,74.19
+2023,8,Q3,Kharif,Gujarat,Surat,Chilli,597.11,1412.75,2.37
+2023,1,Q1,Rabi / Late Rabi,Punjab,Amritsar,Wheat,224.23,771.15,3.44
+2022,10,Q4,Kharif / Rabi Transition,Karnataka,Bengaluru Rural,Pulses,553.16,651.05,1.18
+2022,1,Q1,Rabi / Late Rabi,Maharashtra,Solapur,Sugarcane,66.56,4636.95,69.67
+2023,3,Q1,Rabi / Late Rabi,Tamil Nadu,Tiruchirappalli,Wheat,352.71,837.36,2.37
+2024,2,Q1,Rabi / Late Rabi,Telangana,Nalgonda,Sugarcane,499.52,35429.18,70.93
+2022,9,Q3,Kharif,Uttar Pradesh,Agra,Maize,234.35,1149.66,4.91
+2022,4,Q2,Late Rabi / Zaid,Punjab,Bathinda,Wheat,60.1,204.69,3.41
+2022,9,Q3,Kharif,West Bengal,Nadia,Rice,520.28,1957.29,3.76
+2022,4,Q2,Late Rabi / Zaid,Andhra Pradesh,Anantapur,Rice,52.65,162.7,3.09
+2023,7,Q3,Kharif,Uttar Pradesh,Kanpur,Soybean,481.4,1073.92,2.23
+2024,11,Q4,Kharif / Rabi Transition,Maharashtra,Pune,Millets,107.08,191.74,1.79
+2023,6,Q2,Late Rabi / Zaid,West Bengal,Bardhaman,Wheat,405.82,1251.82,3.08
+2023,10,Q4,Kharif / Rabi Transition,Punjab,Bathinda,Sugarcane,232.62,16080.71,69.13
+2023,4,Q2,Late Rabi / Zaid,Karnataka,Belagavi,Turmeric,165.49,577.06,3.49
+2022,10,Q4,Kharif / Rabi Transition,Tamil Nadu,Coimbatore,Pulses,369.23,422.54,1.14
+2025,11,Q4,Kharif / Rabi Transition,Maharashtra,Kolhapur,Wheat,107.35,349.01,3.25
+2022,4,Q2,Late Rabi / Zaid,Karnataka,Bengaluru Rural,Soybean,592.57,1027.66,1.73
+2022,1,Q1,Rabi / Late Rabi,Tamil Nadu,Salem,Pulses,458.52,369.92,0.81
+2022,4,Q2,Late Rabi / Zaid,Gujarat,Surat,Chilli,594.92,1283.37,2.16
+2024,2,Q1,Rabi / Late Rabi,Tamil Nadu,Coimbatore,Sugarcane,365.94,27014.22,73.82
+2025,6,Q2,Late Rabi / Zaid,Gujarat,Vadodara,Pulses,487.35,352.54,0.72
+2024,4,Q2,Late Rabi / Zaid,Gujarat,Surat,Pulses,560.53,683.42,1.22
+2025,6,Q2,Late Rabi / Zaid,Tamil Nadu,Tiruchirappalli,Sugarcane,331.71,28416.93,85.67
+2023,3,Q1,Rabi / Late Rabi,Tamil Nadu,Coimbatore,Millets,59.08,101.59,1.72
+2022,2,Q1,Rabi / Late Rabi,Gujarat,Vadodara,Maize,463.89,2227.47,4.8
+2025,9,Q3,Kharif,Telangana,Nalgonda,Wheat,421.27,1462.81,3.47
+2025,1,Q1,Rabi / Late Rabi,Andhra Pradesh,Guntur,Pulses,436.64,382.35,0.88
+2025,9,Q3,Kharif,Maharashtra,Nashik,Maize,360.76,1716.11,4.76
+2023,9,Q3,Kharif,West Bengal,Hooghly,Soybean,598.65,1185.34,1.98
+2024,7,Q3,Kharif,Andhra Pradesh,Guntur,Cotton,351.51,685.88,1.95
+2023,11,Q4,Kharif / Rabi Transition,Maharashtra,Nagpur,Chilli,359.41,833.66,2.32
+2022,8,Q3,Kharif,Rajasthan,Udaipur,Cotton,382.36,834.82,2.18
+2024,10,Q4,Kharif / Rabi Transition,Uttar Pradesh,Lucknow,Wheat,178.43,558.1,3.13
+2024,9,Q3,Kharif,West Bengal,Bankura,Cotton,363.52,604.81,1.66
+2024,11,Q4,Kharif / Rabi Transition,Andhra Pradesh,Anantapur,Pulses,364.2,372.82,1.02
+2024,6,Q2,Late Rabi / Zaid,Karnataka,Mysuru,Pulses,439.53,428.52,0.97
+2023,4,Q2,Late Rabi / Zaid,Punjab,Amritsar,Rice,102.94,413.1,4.01
+2025,12,Q4,Kharif / Rabi Transition,Telangana,Nizamabad,Sugarcane,156.21,9156.02,58.61
+2023,1,Q1,Rabi / Late Rabi,Gujarat,Rajkot,Soybean,242.34,391.74,1.62
+2024,2,Q1,Rabi / Late Rabi,Punjab,Jalandhar,Millets,576.28,934.19,1.62
+2022,12,Q4,Kharif / Rabi Transition,Rajasthan,Jaipur,Millets,532.53,927.49,1.74
+2024,3,Q1,Rabi / Late Rabi,West Bengal,Hooghly,Soybean,309.19,491.39,1.59
+2024,10,Q4,Kharif / Rabi Transition,Punjab,Bathinda,Millets,500.91,766.02,1.53
+2024,12,Q4,Kharif / Rabi Transition,Punjab,Ludhiana,Turmeric,328.8,1864.01,5.67
+2023,9,Q3,Kharif,West Bengal,Bankura,Sugarcane,89.28,5312.21,59.5
+2023,11,Q4,Kharif / Rabi Transition,Uttar Pradesh,Kanpur,Cotton,151.49,269.31,1.78
+2022,5,Q2,Late Rabi / Zaid,Telangana,Nalgonda,Wheat,346.72,1108.88,3.2
+2023,11,Q4,Kharif / Rabi Transition,Uttar Pradesh,Varanasi,Sugarcane,549.79,41952.84,76.31
+2025,4,Q2,Late Rabi / Zaid,Telangana,Nalgonda,Chilli,379.69,861.51,2.27
+2024,1,Q1,Rabi / Late Rabi,Gujarat,Vadodara,Rice,359.65,1375.0,3.82
+2023,4,Q2,Late Rabi / Zaid,West Bengal,Bardhaman,Rice,315.65,1118.93,3.54
+2024,5,Q2,Late Rabi / Zaid,Andhra Pradesh,Krishna,Pulses,325.98,329.79,1.01
+2025,6,Q2,Late Rabi / Zaid,Karnataka,Bengaluru Rural,Wheat,205.41,544.62,2.65
+2022,6,Q2,Late Rabi / Zaid,Gujarat,Surat,Wheat,571.0,1560.85,2.73
+2024,12,Q4,Kharif / Rabi Transition,Rajasthan,Ajmer,Rice,172.19,746.61,4.34
+2025,8,Q3,Kharif,Punjab,Ludhiana,Chilli,453.1,1221.26,2.7
+2024,4,Q2,Late Rabi / Zaid,Rajasthan,Udaipur,Sugarcane,43.93,3458.91,78.74
+2022,12,Q4,Kharif / Rabi Transition,Maharashtra,Kolhapur,Sugarcane,343.4,24550.44,71.49
+2025,5,Q2,Late Rabi / Zaid,Andhra Pradesh,Krishna,Groundnut,379.55,712.7,1.88
+2025,2,Q1,Rabi / Late Rabi,Punjab,Jalandhar,Wheat,35.09,85.78,2.44
+2022,9,Q3,Kharif,West Bengal,Nadia,Maize,22.26,94.5,4.25
+2022,2,Q1,Rabi / Late Rabi,Punjab,Amritsar,Maize,253.38,1048.58,4.14
+2025,10,Q4,Kharif / Rabi Transition,Maharashtra,Kolhapur,Turmeric,92.16,464.1,5.04
+2023,2,Q1,Rabi / Late Rabi,Uttar Pradesh,Prayagraj,Sugarcane,566.65,41158.07,72.63
+2023,11,Q4,Kharif / Rabi Transition,Maharashtra,Nagpur,Turmeric,284.91,1589.78,5.58
+2022,2,Q1,Rabi / Late Rabi,Maharashtra,Pune,Groundnut,154.88,338.25,2.18
+2023,4,Q2,Late Rabi / Zaid,Rajasthan,Jaipur,Pulses,495.17,364.83,0.74
+2022,4,Q2,Late Rabi / Zaid,Tamil Nadu,Salem,Wheat,134.54,470.22,3.5
+2025,11,Q4,Kharif / Rabi Transition,Maharashtra,Nagpur,Pulses,528.94,686.2,1.3
+2024,12,Q4,Kharif / Rabi Transition,Tamil Nadu,Thanjavur,Pulses,265.05,312.76,1.18
+2023,1,Q1,Rabi / Late Rabi,Gujarat,Rajkot,Cotton,159.96,321.18,2.01
+2025,11,Q4,Kharif / Rabi Transition,Gujarat,Surat,Groundnut,322.17,623.85,1.94
+2023,8,Q3,Kharif,Rajasthan,Kota,Maize,497.3,1959.55,3.94
+2025,10,Q4,Kharif / Rabi Transition,Uttar Pradesh,Varanasi,Millets,520.5,948.83,1.82
+2025,5,Q2,Late Rabi / Zaid,Gujarat,Junagadh,Soybean,483.27,817.37,1.69
+2022,12,Q4,Kharif / Rabi Transition,Telangana,Nalgonda,Wheat,492.07,1302.24,2.65
+2023,11,Q4,Kharif / Rabi Transition,Maharashtra,Pune,Millets,248.77,314.58,1.26
+2025,3,Q1,Rabi / Late Rabi,Gujarat,Ahmedabad,Cotton,250.0,477.17,1.91
+2022,3,Q1,Rabi / Late Rabi,Punjab,Patiala,Groundnut,487.37,978.87,2.01
+2024,7,Q3,Kharif,Rajasthan,Jaipur,Sugarcane,376.28,26540.9,70.53
+2023,6,Q2,Late Rabi / Zaid,Maharashtra,Nashik,Groundnut,357.56,690.12,1.93
+2025,10,Q4,Kharif / Rabi Transition,Telangana,Karimnagar,Turmeric,218.0,1124.7,5.16
+2025,4,Q2,Late Rabi / Zaid,Uttar Pradesh,Agra,Wheat,357.96,1032.51,2.88
+2023,3,Q1,Rabi / Late Rabi,Uttar Pradesh,Varanasi,Soybean,167.97,282.93,1.68
+2025,5,Q2,Late Rabi / Zaid,Rajasthan,Jaipur,Sugarcane,527.93,39055.08,73.98
+2022,2,Q1,Rabi / Late Rabi,Maharashtra,Solapur,Soybean,38.65,62.7,1.62
+2025,11,Q4,Kharif / Rabi Transition,Punjab,Jalandhar,Turmeric,328.99,1826.55,5.55
+2024,9,Q3,Kharif,Uttar Pradesh,Prayagraj,Rice,537.64,2608.63,4.85
+2022,7,Q3,Kharif,Maharashtra,Nashik,Turmeric,583.76,3060.14,5.24
+2025,2,Q1,Rabi / Late Rabi,Tamil Nadu,Thanjavur,Rice,151.31,562.05,3.71
+2025,5,Q2,Late Rabi / Zaid,Punjab,Patiala,Rice,342.76,1170.16,3.41
+2023,5,Q2,Late Rabi / Zaid,West Bengal,Bankura,Turmeric,117.4,483.33,4.12
+2025,4,Q2,Late Rabi / Zaid,Maharashtra,Solapur,Wheat,248.21,704.86,2.84
+2024,4,Q2,Late Rabi / Zaid,Punjab,Ludhiana,Maize,213.77,757.5,3.54
+2023,10,Q4,Kharif / Rabi Transition,Gujarat,Surat,Wheat,327.18,1264.64,3.87
+2025,2,Q1,Rabi / Late Rabi,Andhra Pradesh,Krishna,Cotton,121.49,220.08,1.81
+2023,6,Q2,Late Rabi / Zaid,Punjab,Jalandhar,Soybean,139.64,222.42,1.59
+2025,1,Q1,Rabi / Late Rabi,Uttar Pradesh,Agra,Millets,439.93,581.74,1.32
+2022,7,Q3,Kharif,Karnataka,Bengaluru Rural,Pulses,482.56,662.4,1.37
+2024,9,Q3,Kharif,Gujarat,Vadodara,Chilli,398.62,934.27,2.34
+2022,8,Q3,Kharif,Gujarat,Vadodara,Cotton,62.02,144.04,2.32
+2022,9,Q3,Kharif,Gujarat,Surat,Rice,594.78,2522.96,4.24
+2025,3,Q1,Rabi / Late Rabi,Punjab,Amritsar,Pulses,48.35,51.64,1.07
+2024,8,Q3,Kharif,Rajasthan,Kota,Chilli,170.65,450.28,2.64
+2022,10,Q4,Kharif / Rabi Transition,Gujarat,Surat,Wheat,389.92,1465.84,3.76
+2025,9,Q3,Kharif,Tamil Nadu,Thanjavur,Maize,332.72,1325.17,3.98
+2023,7,Q3,Kharif,Rajasthan,Ajmer,Pulses,63.58,65.72,1.03
+2025,11,Q4,Kharif / Rabi Transition,Karnataka,Tumakuru,Rice,383.52,1416.08,3.69
+2024,10,Q4,Kharif / Rabi Transition,Gujarat,Surat,Soybean,598.97,1208.71,2.02
+2023,8,Q3,Kharif,Rajasthan,Jaipur,Chilli,161.96,467.35,2.89
+2024,10,Q4,Kharif / Rabi Transition,Telangana,Karimnagar,Maize,116.14,476.17,4.1
+2022,9,Q3,Kharif,Karnataka,Tumakuru,Sugarcane,36.41,2257.41,62.0
+2023,10,Q4,Kharif / Rabi Transition,Andhra Pradesh,Krishna,Chilli,272.07,716.08,2.63
+2024,9,Q3,Kharif,Uttar Pradesh,Kanpur,Chilli,574.4,1221.36,2.13
+2024,1,Q1,Rabi / Late Rabi,Andhra Pradesh,Nellore,Groundnut,147.6,277.95,1.88
+2022,3,Q1,Rabi / Late Rabi,Gujarat,Vadodara,Pulses,288.42,347.76,1.21
+2024,5,Q2,Late Rabi / Zaid,Maharashtra,Kolhapur,Turmeric,396.9,1896.31,4.78
+2024,1,Q1,Rabi / Late Rabi,Gujarat,Rajkot,Maize,271.14,954.59,3.52
+2022,10,Q4,Kharif / Rabi Transition,Uttar Pradesh,Varanasi,Maize,360.94,1698.75,4.71
+2022,10,Q4,Kharif / Rabi Transition,Gujarat,Ahmedabad,Turmeric,240.54,1257.87,5.23
+2025,5,Q2,Late Rabi / Zaid,Tamil Nadu,Thanjavur,Cotton,459.66,721.13,1.57
+2025,6,Q2,Late Rabi / Zaid,Maharashtra,Kolhapur,Maize,285.58,1155.94,4.05
+2024,3,Q1,Rabi / Late Rabi,Uttar Pradesh,Varanasi,Cotton,80.47,145.07,1.8
+2025,5,Q2,Late Rabi / Zaid,Punjab,Ludhiana,Turmeric,559.81,2872.8,5.13
+2024,11,Q4,Kharif / Rabi Transition,Gujarat,Vadodara,Groundnut,31.75,57.0,1.8
+2022,4,Q2,Late Rabi / Zaid,Punjab,Amritsar,Wheat,326.84,963.12,2.95
+2022,3,Q1,Rabi / Late Rabi,Maharashtra,Pune,Wheat,338.81,1160.46,3.43
+2023,3,Q1,Rabi / Late Rabi,Maharashtra,Nagpur,Sugarcane,565.99,33924.25,59.94
+2022,3,Q1,Rabi / Late Rabi,Andhra Pradesh,Kurnool,Wheat,589.14,2282.92,3.88
+2024,12,Q4,Kharif / Rabi Transition,Rajasthan,Udaipur,Soybean,585.21,1130.61,1.93
+2024,7,Q3,Kharif,Andhra Pradesh,Nellore,Sugarcane,242.69,19477.42,80.26
+2023,12,Q4,Kharif / Rabi Transition,Tamil Nadu,Coimbatore,Groundnut,396.29,958.31,2.42
+2022,5,Q2,Late Rabi / Zaid,Tamil Nadu,Madurai,Millets,349.33,444.11,1.27
+2024,7,Q3,Kharif,Punjab,Ludhiana,Wheat,284.62,966.69,3.4
+2022,4,Q2,Late Rabi / Zaid,Rajasthan,Bikaner,Pulses,39.99,36.13,0.9
+2024,1,Q1,Rabi / Late Rabi,Uttar Pradesh,Prayagraj,Pulses,411.0,394.79,0.96
+2024,4,Q2,Late Rabi / Zaid,Telangana,Warangal,Turmeric,361.12,2556.47,7.08
+2024,8,Q3,Kharif,Tamil Nadu,Salem,Chilli,346.62,904.89,2.61
+2024,10,Q4,Kharif / Rabi Transition,Karnataka,Tumakuru,Groundnut,206.52,386.49,1.87
+2024,1,Q1,Rabi / Late Rabi,West Bengal,Nadia,Wheat,149.04,436.65,2.93
+2022,8,Q3,Kharif,West Bengal,Bankura,Cotton,262.6,592.37,2.26
+2022,12,Q4,Kharif / Rabi Transition,Gujarat,Vadodara,Turmeric,109.08,648.76,5.95
+2022,6,Q2,Late Rabi / Zaid,Punjab,Ludhiana,Millets,320.37,421.3,1.32
+2024,1,Q1,Rabi / Late Rabi,Rajasthan,Jaipur,Cotton,550.13,941.16,1.71
+2025,11,Q4,Kharif / Rabi Transition,Karnataka,Dharwad,Wheat,363.46,1197.31,3.29
+2023,4,Q2,Late Rabi / Zaid,West Bengal,Hooghly,Pulses,352.83,404.63,1.15
+2023,3,Q1,Rabi / Late Rabi,Karnataka,Mysuru,Turmeric,94.35,579.7,6.14
+2023,10,Q4,Kharif / Rabi Transition,West Bengal,Hooghly,Maize,431.8,2206.87,5.11
+2025,3,Q1,Rabi / Late Rabi,Rajasthan,Udaipur,Chilli,181.37,528.16,2.91
+2022,1,Q1,Rabi / Late Rabi,Uttar Pradesh,Varanasi,Soybean,55.21,83.85,1.52
+2022,3,Q1,Rabi / Late Rabi,Karnataka,Tumakuru,Chilli,478.7,1032.67,2.16
+2025,7,Q3,Kharif,Telangana,Nizamabad,Pulses,294.27,337.49,1.15
+2022,11,Q4,Kharif / Rabi Transition,Gujarat,Ahmedabad,Millets,76.89,141.08,1.83
+2023,3,Q1,Rabi / Late Rabi,Rajasthan,Ajmer,Cotton,69.0,122.17,1.77
+2024,7,Q3,Kharif,Uttar Pradesh,Varanasi,Wheat,66.11,229.1,3.47
+2023,11,Q4,Kharif / Rabi Transition,Karnataka,Mysuru,Groundnut,424.95,955.48,2.25
+2024,10,Q4,Kharif / Rabi Transition,Uttar Pradesh,Prayagraj,Millets,73.1,129.89,1.78
+2023,5,Q2,Late Rabi / Zaid,Maharashtra,Nashik,Cotton,295.06,447.27,1.52
+2023,5,Q2,Late Rabi / Zaid,Uttar Pradesh,Lucknow,Wheat,174.82,645.64,3.69
+2024,5,Q2,Late Rabi / Zaid,Andhra Pradesh,Kurnool,Groundnut,57.39,111.29,1.94
+2022,2,Q1,Rabi / Late Rabi,Uttar Pradesh,Kanpur,Millets,429.54,841.05,1.96
+2023,3,Q1,Rabi / Late Rabi,West Bengal,Bardhaman,Chilli,240.24,524.64,2.18
+2025,6,Q2,Late Rabi / Zaid,Rajasthan,Udaipur,Sugarcane,454.72,24148.19,53.11
+2023,8,Q3,Kharif,Telangana,Karimnagar,Turmeric,164.23,965.8,5.88
+2022,10,Q4,Kharif / Rabi Transition,West Bengal,Hooghly,Turmeric,474.05,2246.0,4.74
+2023,8,Q3,Kharif,Punjab,Patiala,Maize,145.03,658.03,4.54
+2024,10,Q4,Kharif / Rabi Transition,Telangana,Nizamabad,Sugarcane,161.8,11472.27,70.9
+2022,6,Q2,Late Rabi / Zaid,Tamil Nadu,Thanjavur,Millets,125.53,240.96,1.92
+2023,4,Q2,Late Rabi / Zaid,Maharashtra,Pune,Rice,579.13,2206.25,3.81
+2022,11,Q4,Kharif / Rabi Transition,Gujarat,Vadodara,Rice,215.74,642.04,2.98
+2024,10,Q4,Kharif / Rabi Transition,West Bengal,Bardhaman,Maize,148.73,794.67,5.34
+2023,10,Q4,Kharif / Rabi Transition,Karnataka,Dharwad,Pulses,203.44,213.04,1.05
+2023,9,Q3,Kharif,Uttar Pradesh,Agra,Chilli,553.07,1107.86,2.0
+2022,6,Q2,Late Rabi / Zaid,Tamil Nadu,Tiruchirappalli,Pulses,68.47,67.75,0.99
+2023,2,Q1,Rabi / Late Rabi,Andhra Pradesh,Kurnool,Wheat,572.86,1497.7,2.61
+2024,10,Q4,Kharif / Rabi Transition,Andhra Pradesh,Nellore,Cotton,412.09,683.11,1.66
+2024,6,Q2,Late Rabi / Zaid,Rajasthan,Udaipur,Maize,563.87,2165.51,3.84
+2023,9,Q3,Kharif,Rajasthan,Kota,Chilli,281.75,720.64,2.56
+2022,10,Q4,Kharif / Rabi Transition,Rajasthan,Jaipur,Turmeric,176.95,949.07,5.36
+2025,4,Q2,Late Rabi / Zaid,Rajasthan,Jaipur,Soybean,283.42,500.85,1.77
+2022,4,Q2,Late Rabi / Zaid,Tamil Nadu,Salem,Groundnut,94.75,172.28,1.82
+2022,6,Q2,Late Rabi / Zaid,Uttar Pradesh,Prayagraj,Maize,77.02,278.55,3.62
+2024,7,Q3,Kharif,West Bengal,Nadia,Soybean,508.97,952.17,1.87
+2022,5,Q2,Late Rabi / Zaid,Andhra Pradesh,Kurnool,Rice,120.35,534.71,4.44
+2022,4,Q2,Late Rabi / Zaid,Tamil Nadu,Coimbatore,Pulses,390.91,314.53,0.8
+2022,11,Q4,Kharif / Rabi Transition,Andhra Pradesh,Kurnool,Cotton,20.48,31.63,1.54
+2023,10,Q4,Kharif / Rabi Transition,Telangana,Nizamabad,Wheat,127.96,363.18,2.84
+2025,1,Q1,Rabi / Late Rabi,Andhra Pradesh,Anantapur,Soybean,201.02,287.26,1.43
+2025,12,Q4,Kharif / Rabi Transition,West Bengal,Bardhaman,Wheat,434.66,1625.39,3.74
+2022,2,Q1,Rabi / Late Rabi,Andhra Pradesh,Kurnool,Rice,64.45,206.69,3.21
+2025,8,Q3,Kharif,Telangana,Nizamabad,Turmeric,432.24,2736.2,6.33
+2023,1,Q1,Rabi / Late Rabi,Maharashtra,Kolhapur,Wheat,231.51,719.73,3.11
+2024,8,Q3,Kharif,Punjab,Ludhiana,Millets,169.25,250.43,1.48
+2022,1,Q1,Rabi / Late Rabi,Punjab,Ludhiana,Millets,441.67,758.64,1.72
+2022,7,Q3,Kharif,Andhra Pradesh,Anantapur,Cotton,133.12,268.51,2.02
+2023,9,Q3,Kharif,Karnataka,Belagavi,Maize,245.07,1168.08,4.77
+2022,7,Q3,Kharif,Rajasthan,Ajmer,Wheat,560.44,1927.69,3.44
+2025,12,Q4,Kharif / Rabi Transition,Tamil Nadu,Tiruchirappalli,Soybean,558.38,891.95,1.6
+2022,3,Q1,Rabi / Late Rabi,Rajasthan,Jaipur,Rice,83.5,268.12,3.21
+2022,9,Q3,Kharif,Rajasthan,Kota,Millets,362.32,612.92,1.69
+2024,4,Q2,Late Rabi / Zaid,Uttar Pradesh,Prayagraj,Cotton,27.54,49.74,1.81
+2025,4,Q2,Late Rabi / Zaid,Andhra Pradesh,Guntur,Groundnut,460.76,1096.49,2.38
+2022,10,Q4,Kharif / Rabi Transition,Punjab,Ludhiana,Soybean,412.76,750.96,1.82
+2023,6,Q2,Late Rabi / Zaid,Karnataka,Dharwad,Wheat,85.03,241.73,2.84
+2022,7,Q3,Kharif,Maharashtra,Nashik,Wheat,96.88,355.15,3.67
+2022,5,Q2,Late Rabi / Zaid,Karnataka,Mysuru,Turmeric,540.99,2424.61,4.48
+2025,10,Q4,Kharif / Rabi Transition,Tamil Nadu,Salem,Cotton,86.6,188.84,2.18
+2023,10,Q4,Kharif / Rabi Transition,Karnataka,Mysuru,Chilli,294.09,570.75,1.94
+2024,5,Q2,Late Rabi / Zaid,Punjab,Patiala,Maize,303.61,1201.98,3.96
+2022,2,Q1,Rabi / Late Rabi,Karnataka,Tumakuru,Soybean,347.88,628.54,1.81
+2022,2,Q1,Rabi / Late Rabi,Tamil Nadu,Coimbatore,Turmeric,61.63,317.65,5.15
+2022,3,Q1,Rabi / Late Rabi,Punjab,Amritsar,Groundnut,462.78,814.72,1.76
+2022,12,Q4,Kharif / Rabi Transition,Telangana,Nizamabad,Millets,364.96,581.15,1.59
+2024,9,Q3,Kharif,Rajasthan,Udaipur,Chilli,300.41,752.17,2.5
+2023,12,Q4,Kharif / Rabi Transition,Punjab,Ludhiana,Wheat,405.49,1398.21,3.45
+2022,2,Q1,Rabi / Late Rabi,Andhra Pradesh,Guntur,Wheat,390.46,1215.26,3.11
+2023,1,Q1,Rabi / Late Rabi,Telangana,Warangal,Rice,271.36,1068.25,3.94
+2024,7,Q3,Kharif,Rajasthan,Udaipur,Chilli,302.45,908.25,3.0
+2025,12,Q4,Kharif / Rabi Transition,Maharashtra,Nashik,Groundnut,297.95,657.36,2.21
+2023,4,Q2,Late Rabi / Zaid,Telangana,Nalgonda,Sugarcane,599.66,32079.85,53.5
+2022,12,Q4,Kharif / Rabi Transition,Karnataka,Mysuru,Rice,34.79,158.8,4.56
+2022,12,Q4,Kharif / Rabi Transition,Tamil Nadu,Coimbatore,Soybean,336.71,659.23,1.96
+2023,6,Q2,Late Rabi / Zaid,West Bengal,Hooghly,Rice,447.73,1792.63,4.0
+2025,4,Q2,Late Rabi / Zaid,Andhra Pradesh,Anantapur,Cotton,271.74,495.88,1.82
+2025,7,Q3,Kharif,Andhra Pradesh,Anantapur,Chilli,511.19,1352.36,2.65
+2025,7,Q3,Kharif,Andhra Pradesh,Nellore,Chilli,567.6,1410.68,2.49
+2022,1,Q1,Rabi / Late Rabi,Karnataka,Dharwad,Maize,232.68,834.56,3.59
+2024,11,Q4,Kharif / Rabi Transition,Tamil Nadu,Madurai,Soybean,322.05,664.33,2.06
+2025,5,Q2,Late Rabi / Zaid,Karnataka,Dharwad,Wheat,80.04,234.44,2.93
+2025,10,Q4,Kharif / Rabi Transition,Maharashtra,Kolhapur,Wheat,468.83,1498.31,3.2
+2022,7,Q3,Kharif,Gujarat,Junagadh,Wheat,42.46,162.41,3.83
+2023,5,Q2,Late Rabi / Zaid,Karnataka,Belagavi,Chilli,298.75,725.77,2.43
+2024,11,Q4,Kharif / Rabi Transition,Gujarat,Ahmedabad,Cotton,220.8,478.71,2.17
+2022,4,Q2,Late Rabi / Zaid,Punjab,Patiala,Turmeric,422.55,2077.55,4.92
+2022,5,Q2,Late Rabi / Zaid,Tamil Nadu,Thanjavur,Sugarcane,537.77,31998.85,59.5
+2022,2,Q1,Rabi / Late Rabi,Punjab,Jalandhar,Sugarcane,266.12,18594.59,69.87
+2025,7,Q3,Kharif,Gujarat,Vadodara,Groundnut,573.48,1441.7,2.51
+2023,12,Q4,Kharif / Rabi Transition,Telangana,Nalgonda,Turmeric,137.55,680.06,4.94
+2024,12,Q4,Kharif / Rabi Transition,Gujarat,Junagadh,Millets,274.78,439.25,1.6
+2023,9,Q3,Kharif,Punjab,Ludhiana,Maize,36.44,149.34,4.1
+2025,11,Q4,Kharif / Rabi Transition,West Bengal,Bankura,Rice,83.9,313.22,3.73
+2025,1,Q1,Rabi / Late Rabi,Maharashtra,Kolhapur,Groundnut,323.59,713.67,2.21
+2025,10,Q4,Kharif / Rabi Transition,Punjab,Ludhiana,Soybean,319.22,554.76,1.74
+2024,2,Q1,Rabi / Late Rabi,Punjab,Patiala,Soybean,97.71,157.18,1.61
+2022,6,Q2,Late Rabi / Zaid,Rajasthan,Ajmer,Cotton,154.61,212.87,1.38
+2024,1,Q1,Rabi / Late Rabi,Andhra Pradesh,Kurnool,Rice,519.25,1586.03,3.05
+2024,2,Q1,Rabi / Late Rabi,Punjab,Amritsar,Sugarcane,109.43,8002.63,73.13
+2025,11,Q4,Kharif / Rabi Transition,Rajasthan,Jaipur,Turmeric,496.54,2521.54,5.08
+2024,11,Q4,Kharif / Rabi Transition,West Bengal,Bardhaman,Millets,163.78,306.91,1.87
+2025,4,Q2,Late Rabi / Zaid,Telangana,Karimnagar,Sugarcane,24.11,1095.14,45.42
+2023,10,Q4,Kharif / Rabi Transition,Tamil Nadu,Thanjavur,Maize,43.45,154.31,3.55
+2022,5,Q2,Late Rabi / Zaid,Telangana,Nalgonda,Rice,458.8,1550.58,3.38
+2025,1,Q1,Rabi / Late Rabi,Rajasthan,Bikaner,Turmeric,344.36,1854.22,5.38
+2022,12,Q4,Kharif / Rabi Transition,Andhra Pradesh,Anantapur,Chilli,563.79,1335.0,2.37
+2022,1,Q1,Rabi / Late Rabi,Uttar Pradesh,Lucknow,Soybean,281.66,430.81,1.53
+2023,4,Q2,Late Rabi / Zaid,Tamil Nadu,Coimbatore,Soybean,479.95,598.95,1.25
+2023,6,Q2,Late Rabi / Zaid,Uttar Pradesh,Kanpur,Cotton,580.72,909.75,1.57
+2025,7,Q3,Kharif,Gujarat,Surat,Groundnut,340.55,750.03,2.2
+2025,6,Q2,Late Rabi / Zaid,Maharashtra,Solapur,Pulses,560.62,628.39,1.12
+2023,9,Q3,Kharif,Karnataka,Belagavi,Rice,346.53,1534.3,4.43
+2024,3,Q1,Rabi / Late Rabi,Punjab,Ludhiana,Turmeric,452.76,2587.82,5.72
+2023,8,Q3,Kharif,Rajasthan,Ajmer,Millets,516.46,691.9,1.34
+2022,7,Q3,Kharif,Andhra Pradesh,Guntur,Soybean,435.89,806.12,1.85
+2023,11,Q4,Kharif / Rabi Transition,Tamil Nadu,Thanjavur,Pulses,350.9,394.08,1.12
+2024,12,Q4,Kharif / Rabi Transition,Maharashtra,Kolhapur,Turmeric,348.92,2605.57,7.47
+2024,9,Q3,Kharif,Maharashtra,Solapur,Groundnut,576.26,1422.04,2.47
+2025,3,Q1,Rabi / Late Rabi,Karnataka,Bengaluru Rural,Millets,552.97,878.43,1.59
+2025,3,Q1,Rabi / Late Rabi,West Bengal,Murshidabad,Rice,463.92,1667.54,3.59
+2025,11,Q4,Kharif / Rabi Transition,Gujarat,Vadodara,Wheat,240.95,792.38,3.29
+2024,2,Q1,Rabi / Late Rabi,West Bengal,Hooghly,Millets,505.82,888.16,1.76
+2022,12,Q4,Kharif / Rabi Transition,Telangana,Karimnagar,Rice,294.62,1236.55,4.2
+2023,10,Q4,Kharif / Rabi Transition,Rajasthan,Udaipur,Chilli,363.46,914.49,2.52
+2023,5,Q2,Late Rabi / Zaid,Karnataka,Mysuru,Pulses,335.58,344.12,1.03
+2022,4,Q2,Late Rabi / Zaid,Maharashtra,Nashik,Turmeric,298.45,1916.7,6.42
+2022,3,Q1,Rabi / Late Rabi,Maharashtra,Pune,Pulses,520.94,625.96,1.2
+2022,7,Q3,Kharif,Karnataka,Mysuru,Cotton,483.48,847.79,1.75
+2025,7,Q3,Kharif,Karnataka,Belagavi,Chilli,318.31,929.38,2.92
+2022,11,Q4,Kharif / Rabi Transition,Rajasthan,Ajmer,Pulses,584.54,756.94,1.29
+2025,1,Q1,Rabi / Late Rabi,Telangana,Khammam,Groundnut,505.58,1074.31,2.12
+2025,2,Q1,Rabi / Late Rabi,Telangana,Khammam,Maize,278.52,1080.45,3.88
+2023,2,Q1,Rabi / Late Rabi,Tamil Nadu,Madurai,Pulses,168.87,204.41,1.21
+2022,10,Q4,Kharif / Rabi Transition,Telangana,Warangal,Chilli,252.99,715.65,2.83
+2025,11,Q4,Kharif / Rabi Transition,Uttar Pradesh,Kanpur,Soybean,246.46,510.23,2.07
+2023,4,Q2,Late Rabi / Zaid,Uttar Pradesh,Varanasi,Sugarcane,210.28,14444.12,68.69
+2022,4,Q2,Late Rabi / Zaid,Punjab,Patiala,Rice,598.65,2190.27,3.66
+2024,4,Q2,Late Rabi / Zaid,Karnataka,Belagavi,Maize,310.7,1272.36,4.1
+2025,10,Q4,Kharif / Rabi Transition,Telangana,Karimnagar,Rice,103.05,324.91,3.15
+2023,3,Q1,Rabi / Late Rabi,Rajasthan,Jaipur,Cotton,209.96,317.21,1.51
+2025,11,Q4,Kharif / Rabi Transition,Rajasthan,Jaipur,Chilli,422.83,1194.25,2.82
+2025,4,Q2,Late Rabi / Zaid,Tamil Nadu,Coimbatore,Cotton,380.65,636.31,1.67
+2023,2,Q1,Rabi / Late Rabi,West Bengal,Murshidabad,Pulses,407.7,458.44,1.12
+2022,9,Q3,Kharif,Uttar Pradesh,Prayagraj,Millets,130.07,264.86,2.04
+2025,7,Q3,Kharif,Rajasthan,Udaipur,Chilli,261.1,620.92,2.38
+2024,10,Q4,Kharif / Rabi Transition,Tamil Nadu,Coimbatore,Rice,486.64,1830.14,3.76
+2023,9,Q3,Kharif,Karnataka,Dharwad,Rice,493.18,1838.17,3.73
+2024,10,Q4,Kharif / Rabi Transition,Maharashtra,Pune,Cotton,245.81,553.79,2.25
+2025,10,Q4,Kharif / Rabi Transition,Tamil Nadu,Madurai,Cotton,141.91,290.9,2.05
+2025,4,Q2,Late Rabi / Zaid,Gujarat,Rajkot,Pulses,111.95,112.22,1.0
+2022,3,Q1,Rabi / Late Rabi,Andhra Pradesh,Krishna,Maize,546.84,2247.26,4.11
+2023,3,Q1,Rabi / Late Rabi,Karnataka,Dharwad,Maize,142.51,578.11,4.06
+2023,2,Q1,Rabi / Late Rabi,Maharashtra,Solapur,Chilli,228.76,470.6,2.06
+2022,5,Q2,Late Rabi / Zaid,Uttar Pradesh,Kanpur,Millets,529.42,916.26,1.73
+2024,4,Q2,Late Rabi / Zaid,Uttar Pradesh,Prayagraj,Cotton,50.93,117.97,2.32
+2025,6,Q2,Late Rabi / Zaid,Andhra Pradesh,Anantapur,Soybean,126.99,223.7,1.76
+2023,5,Q2,Late Rabi / Zaid,Maharashtra,Nagpur,Millets,376.78,559.69,1.49
+2022,8,Q3,Kharif,Rajasthan,Jaipur,Chilli,334.68,863.74,2.58
+2023,4,Q2,Late Rabi / Zaid,Andhra Pradesh,Nellore,Cotton,47.48,77.98,1.64
+2024,11,Q4,Kharif / Rabi Transition,Andhra Pradesh,Krishna,Rice,352.95,1559.82,4.42
+2022,1,Q1,Rabi / Late Rabi,Karnataka,Belagavi,Wheat,212.14,692.01,3.26
+2025,9,Q3,Kharif,Punjab,Patiala,Turmeric,459.86,3345.29,7.27
+2025,11,Q4,Kharif / Rabi Transition,Punjab,Patiala,Pulses,502.77,605.97,1.21
+2025,12,Q4,Kharif / Rabi Transition,Maharashtra,Solapur,Chilli,390.21,935.97,2.4
+2025,2,Q1,Rabi / Late Rabi,Maharashtra,Kolhapur,Sugarcane,495.44,34974.91,70.59
+2024,3,Q1,Rabi / Late Rabi,Punjab,Jalandhar,Chilli,459.01,994.01,2.17
+2025,6,Q2,Late Rabi / Zaid,Uttar Pradesh,Kanpur,Chilli,355.91,745.56,2.09
+2022,4,Q2,Late Rabi / Zaid,Uttar Pradesh,Prayagraj,Groundnut,481.56,1033.92,2.15
+2022,6,Q2,Late Rabi / Zaid,Uttar Pradesh,Varanasi,Maize,516.77,1890.05,3.66
+2022,9,Q3,Kharif,Andhra Pradesh,Anantapur,Maize,528.31,2443.96,4.63
+2022,11,Q4,Kharif / Rabi Transition,Karnataka,Belagavi,Rice,316.69,999.04,3.15
+2024,6,Q2,Late Rabi / Zaid,Telangana,Khammam,Sugarcane,171.76,11765.25,68.5
+2025,3,Q1,Rabi / Late Rabi,Tamil Nadu,Coimbatore,Wheat,593.14,1550.09,2.61
+2023,3,Q1,Rabi / Late Rabi,Maharashtra,Pune,Soybean,478.22,804.49,1.68
+2023,3,Q1,Rabi / Late Rabi,Andhra Pradesh,Guntur,Turmeric,385.77,1965.16,5.09
+2023,9,Q3,Kharif,Tamil Nadu,Tiruchirappalli,Turmeric,479.61,3680.28,7.67
+2024,8,Q3,Kharif,Punjab,Patiala,Rice,459.65,1480.04,3.22
+2023,11,Q4,Kharif / Rabi Transition,Rajasthan,Jaipur,Cotton,151.19,287.3,1.9
+2025,3,Q1,Rabi / Late Rabi,West Bengal,Murshidabad,Millets,94.17,131.54,1.4
+2022,3,Q1,Rabi / Late Rabi,Rajasthan,Udaipur,Turmeric,33.51,176.67,5.27
+2024,2,Q1,Rabi / Late Rabi,Tamil Nadu,Coimbatore,Turmeric,396.37,2259.51,5.7
+2022,4,Q2,Late Rabi / Zaid,Rajasthan,Ajmer,Wheat,139.85,365.5,2.61
+2022,4,Q2,Late Rabi / Zaid,Andhra Pradesh,Krishna,Rice,111.32,403.43,3.62
+2024,12,Q4,Kharif / Rabi Transition,Uttar Pradesh,Varanasi,Maize,349.3,1443.45,4.13
+2024,3,Q1,Rabi / Late Rabi,Uttar Pradesh,Prayagraj,Rice,269.91,1039.86,3.85
+2022,4,Q2,Late Rabi / Zaid,West Bengal,Hooghly,Wheat,507.75,1421.74,2.8
+2024,2,Q1,Rabi / Late Rabi,Rajasthan,Ajmer,Groundnut,38.03,93.07,2.45
+2023,4,Q2,Late Rabi / Zaid,Tamil Nadu,Madurai,Wheat,562.65,1287.33,2.29
+2023,6,Q2,Late Rabi / Zaid,Tamil Nadu,Salem,Chilli,259.97,449.22,1.73
+2022,6,Q2,Late Rabi / Zaid,Karnataka,Mysuru,Turmeric,43.17,200.44,4.64
+2023,5,Q2,Late Rabi / Zaid,Rajasthan,Ajmer,Turmeric,392.78,1858.7,4.73
+2022,12,Q4,Kharif / Rabi Transition,Andhra Pradesh,Kurnool,Pulses,444.75,522.32,1.17
+2022,1,Q1,Rabi / Late Rabi,Gujarat,Surat,Cotton,265.93,513.54,1.93
+2025,5,Q2,Late Rabi / Zaid,West Bengal,Nadia,Sugarcane,147.54,10054.49,68.15
+2023,9,Q3,Kharif,Rajasthan,Jaipur,Turmeric,67.24,339.77,5.05
+2025,9,Q3,Kharif,Punjab,Ludhiana,Rice,570.57,2105.78,3.69
+2024,1,Q1,Rabi / Late Rabi,Tamil Nadu,Thanjavur,Maize,379.67,1595.58,4.2
+2025,3,Q1,Rabi / Late Rabi,Telangana,Nizamabad,Wheat,89.53,238.97,2.67
+2023,3,Q1,Rabi / Late Rabi,Telangana,Khammam,Rice,572.7,2004.02,3.5
+2023,9,Q3,Kharif,Punjab,Patiala,Groundnut,433.47,821.76,1.9
+2025,3,Q1,Rabi / Late Rabi,West Bengal,Nadia,Rice,592.4,1920.99,3.24
+2023,4,Q2,Late Rabi / Zaid,Punjab,Jalandhar,Groundnut,404.72,759.41,1.88
+2024,11,Q4,Kharif / Rabi Transition,Telangana,Khammam,Millets,379.65,558.96,1.47
+2025,2,Q1,Rabi / Late Rabi,Andhra Pradesh,Krishna,Chilli,103.14,233.53,2.26
+2024,3,Q1,Rabi / Late Rabi,Telangana,Khammam,Groundnut,237.13,462.69,1.95
+2023,11,Q4,Kharif / Rabi Transition,Andhra Pradesh,Nellore,Groundnut,495.53,1023.92,2.07
+2023,10,Q4,Kharif / Rabi Transition,Gujarat,Ahmedabad,Pulses,244.1,267.09,1.09
+2023,7,Q3,Kharif,Telangana,Nizamabad,Millets,403.07,714.71,1.77
+2022,11,Q4,Kharif / Rabi Transition,Gujarat,Surat,Pulses,220.68,242.42,1.1
+2023,7,Q3,Kharif,Andhra Pradesh,Guntur,Maize,500.62,2182.74,4.36
+2025,8,Q3,Kharif,Gujarat,Ahmedabad,Groundnut,359.94,808.37,2.25
+2024,6,Q2,Late Rabi / Zaid,Uttar Pradesh,Lucknow,Rice,218.76,755.41,3.45
+2023,10,Q4,Kharif / Rabi Transition,Karnataka,Belagavi,Wheat,62.36,217.7,3.49
+2023,8,Q3,Kharif,Punjab,Ludhiana,Pulses,531.4,499.98,0.94
+2022,11,Q4,Kharif / Rabi Transition,Telangana,Khammam,Pulses,191.29,224.6,1.17
+2024,12,Q4,Kharif / Rabi Transition,Tamil Nadu,Tiruchirappalli,Soybean,59.98,83.01,1.38
+2025,2,Q1,Rabi / Late Rabi,Uttar Pradesh,Kanpur,Millets,81.48,132.69,1.63
+2024,2,Q1,Rabi / Late Rabi,Tamil Nadu,Thanjavur,Wheat,178.83,477.59,2.67
+2022,6,Q2,Late Rabi / Zaid,Rajasthan,Kota,Groundnut,111.74,184.25,1.65
+2024,12,Q4,Kharif / Rabi Transition,Andhra Pradesh,Anantapur,Chilli,322.69,920.67,2.85
+2022,8,Q3,Kharif,Telangana,Karimnagar,Maize,51.77,230.67,4.46
+2025,8,Q3,Kharif,Rajasthan,Ajmer,Sugarcane,275.79,18033.85,65.39
+2022,1,Q1,Rabi / Late Rabi,Andhra Pradesh,Guntur,Sugarcane,61.66,4554.88,73.87
+2022,12,Q4,Kharif / Rabi Transition,Telangana,Karimnagar,Groundnut,588.18,1307.47,2.22
+2022,11,Q4,Kharif / Rabi Transition,West Bengal,Murshidabad,Cotton,157.87,297.64,1.89
+2025,6,Q2,Late Rabi / Zaid,Rajasthan,Jaipur,Turmeric,124.61,544.94,4.37
+2023,12,Q4,Kharif / Rabi Transition,Tamil Nadu,Thanjavur,Pulses,159.77,169.23,1.06
+2022,6,Q2,Late Rabi / Zaid,Gujarat,Ahmedabad,Soybean,113.72,162.75,1.43
+2023,12,Q4,Kharif / Rabi Transition,Telangana,Nizamabad,Wheat,559.27,1757.57,3.14
+2023,7,Q3,Kharif,Maharashtra,Nagpur,Turmeric,282.61,1826.07,6.46
+2024,11,Q4,Kharif / Rabi Transition,Karnataka,Mysuru,Maize,132.16,484.01,3.66
+2024,10,Q4,Kharif / Rabi Transition,Maharashtra,Solapur,Maize,398.14,1705.89,4.28
+2023,8,Q3,Kharif,West Bengal,Murshidabad,Pulses,316.31,437.59,1.38
+2022,7,Q3,Kharif,Uttar Pradesh,Varanasi,Soybean,247.78,490.46,1.98
+2025,7,Q3,Kharif,Telangana,Nalgonda,Sugarcane,496.5,29319.26,59.05
+2024,2,Q1,Rabi / Late Rabi,Gujarat,Vadodara,Turmeric,298.72,1597.05,5.35
+2022,5,Q2,Late Rabi / Zaid,West Bengal,Murshidabad,Maize,232.7,648.45,2.79
+2022,9,Q3,Kharif,Maharashtra,Solapur,Wheat,280.19,1109.23,3.96
+2025,3,Q1,Rabi / Late Rabi,Gujarat,Rajkot,Cotton,572.98,1035.6,1.81
+2023,12,Q4,Kharif / Rabi Transition,Maharashtra,Solapur,Soybean,113.7,173.16,1.52
+2022,2,Q1,Rabi / Late Rabi,Uttar Pradesh,Kanpur,Soybean,183.16,368.69,2.01
+2025,3,Q1,Rabi / Late Rabi,Punjab,Jalandhar,Soybean,395.33,718.65,1.82
+2022,2,Q1,Rabi / Late Rabi,Tamil Nadu,Tiruchirappalli,Rice,255.83,911.0,3.56
+2022,2,Q1,Rabi / Late Rabi,Maharashtra,Nagpur,Millets,234.29,387.16,1.65
+2024,2,Q1,Rabi / Late Rabi,Maharashtra,Nashik,Cotton,333.28,541.99,1.63
+2022,8,Q3,Kharif,Karnataka,Belagavi,Wheat,123.32,474.1,3.84
+2025,7,Q3,Kharif,Andhra Pradesh,Kurnool,Pulses,128.14,156.51,1.22
+2022,8,Q3,Kharif,Karnataka,Mysuru,Wheat,418.32,1396.31,3.34
+2023,8,Q3,Kharif,Rajasthan,Ajmer,Turmeric,344.64,2312.45,6.71
+2024,2,Q1,Rabi / Late Rabi,Tamil Nadu,Tiruchirappalli,Millets,442.17,707.84,1.6
+2024,4,Q2,Late Rabi / Zaid,Uttar Pradesh,Agra,Cotton,500.09,837.56,1.67
+2023,10,Q4,Kharif / Rabi Transition,Rajasthan,Ajmer,Cotton,361.91,574.1,1.59
+2023,7,Q3,Kharif,Karnataka,Tumakuru,Groundnut,571.61,1387.84,2.43
+2023,5,Q2,Late Rabi / Zaid,Gujarat,Junagadh,Sugarcane,108.49,7521.93,69.33
+2023,7,Q3,Kharif,West Bengal,Bankura,Soybean,547.0,1249.66,2.28
+2022,6,Q2,Late Rabi / Zaid,Uttar Pradesh,Varanasi,Wheat,315.39,910.2,2.89
+2024,1,Q1,Rabi / Late Rabi,Gujarat,Ahmedabad,Pulses,431.38,456.52,1.06
+2022,7,Q3,Kharif,Rajasthan,Kota,Soybean,242.14,488.5,2.02
+2023,1,Q1,Rabi / Late Rabi,Andhra Pradesh,Krishna,Rice,420.44,1675.4,3.98
+2025,3,Q1,Rabi / Late Rabi,Andhra Pradesh,Krishna,Groundnut,274.06,613.29,2.24
+2024,1,Q1,Rabi / Late Rabi,Gujarat,Vadodara,Rice,546.46,2300.03,4.21
+2022,3,Q1,Rabi / Late Rabi,Rajasthan,Ajmer,Turmeric,182.53,884.56,4.85
+2023,2,Q1,Rabi / Late Rabi,Gujarat,Rajkot,Turmeric,164.35,862.03,5.25
+2023,7,Q3,Kharif,West Bengal,Hooghly,Turmeric,577.97,3118.58,5.4
+2025,4,Q2,Late Rabi / Zaid,Maharashtra,Nashik,Cotton,477.65,779.39,1.63
+2024,12,Q4,Kharif / Rabi Transition,Tamil Nadu,Salem,Millets,541.31,990.07,1.83
+2022,11,Q4,Kharif / Rabi Transition,Rajasthan,Udaipur,Turmeric,300.9,1600.41,5.32
+2024,2,Q1,Rabi / Late Rabi,West Bengal,Bankura,Millets,60.37,80.93,1.34
+2022,5,Q2,Late Rabi / Zaid,Telangana,Nizamabad,Turmeric,340.37,1905.97,5.6
+2025,7,Q3,Kharif,West Bengal,Nadia,Millets,533.07,841.5,1.58
+2022,9,Q3,Kharif,Telangana,Nalgonda,Maize,487.61,1578.9,3.24
+2022,9,Q3,Kharif,Andhra Pradesh,Kurnool,Millets,130.24,239.02,1.84
+2023,9,Q3,Kharif,Uttar Pradesh,Agra,Maize,425.58,1757.0,4.13
+2023,2,Q1,Rabi / Late Rabi,Andhra Pradesh,Krishna,Chilli,127.6,276.39,2.17
+2022,3,Q1,Rabi / Late Rabi,Gujarat,Rajkot,Millets,417.03,713.7,1.71
+2024,5,Q2,Late Rabi / Zaid,Tamil Nadu,Coimbatore,Groundnut,146.68,247.26,1.69
+2024,11,Q4,Kharif / Rabi Transition,Telangana,Khammam,Wheat,342.86,1109.71,3.24
+2024,1,Q1,Rabi / Late Rabi,Uttar Pradesh,Prayagraj,Groundnut,468.34,844.74,1.8
+2022,6,Q2,Late Rabi / Zaid,Uttar Pradesh,Agra,Sugarcane,523.53,32786.94,62.63
+2024,10,Q4,Kharif / Rabi Transition,Rajasthan,Udaipur,Millets,296.25,488.84,1.65
+2024,6,Q2,Late Rabi / Zaid,Punjab,Patiala,Maize,515.6,1844.41,3.58
+2024,10,Q4,Kharif / Rabi Transition,West Bengal,Bardhaman,Cotton,106.9,193.53,1.81
+2024,1,Q1,Rabi / Late Rabi,Tamil Nadu,Madurai,Pulses,60.98,69.41,1.14
+2024,12,Q4,Kharif / Rabi Transition,Gujarat,Surat,Millets,576.32,915.59,1.59
+2023,7,Q3,Kharif,Karnataka,Belagavi,Soybean,417.8,759.06,1.82
+2023,10,Q4,Kharif / Rabi Transition,Tamil Nadu,Madurai,Chilli,459.02,1025.04,2.23
+2025,2,Q1,Rabi / Late Rabi,Uttar Pradesh,Varanasi,Maize,44.4,185.75,4.18
+2025,4,Q2,Late Rabi / Zaid,West Bengal,Bankura,Chilli,24.26,43.67,1.8
+2024,10,Q4,Kharif / Rabi Transition,Uttar Pradesh,Lucknow,Wheat,540.03,1845.51,3.42
+2025,3,Q1,Rabi / Late Rabi,West Bengal,Bankura,Chilli,370.75,959.77,2.59
+2022,3,Q1,Rabi / Late Rabi,West Bengal,Nadia,Rice,362.14,1209.38,3.34
+2022,6,Q2,Late Rabi / Zaid,Maharashtra,Nagpur,Wheat,329.16,866.78,2.63
+2023,4,Q2,Late Rabi / Zaid,Gujarat,Junagadh,Turmeric,598.44,3576.94,5.98
+2022,2,Q1,Rabi / Late Rabi,Uttar Pradesh,Lucknow,Sugarcane,219.67,14435.46,65.71
+2024,1,Q1,Rabi / Late Rabi,Gujarat,Ahmedabad,Groundnut,482.86,977.53,2.02
+2023,1,Q1,Rabi / Late Rabi,Uttar Pradesh,Prayagraj,Sugarcane,562.16,40818.58,72.61
+2025,10,Q4,Kharif / Rabi Transition,Rajasthan,Jaipur,Sugarcane,498.06,37831.21,75.96
+2024,1,Q1,Rabi / Late Rabi,Andhra Pradesh,Kurnool,Soybean,339.56,593.22,1.75
+2024,5,Q2,Late Rabi / Zaid,Karnataka,Bengaluru Rural,Pulses,553.81,645.44,1.17
+2023,1,Q1,Rabi / Late Rabi,Rajasthan,Bikaner,Pulses,507.35,587.08,1.16
+2022,12,Q4,Kharif / Rabi Transition,Maharashtra,Nashik,Rice,316.54,1319.4,4.17
+2022,2,Q1,Rabi / Late Rabi,Punjab,Ludhiana,Turmeric,155.89,732.36,4.7
+2025,12,Q4,Kharif / Rabi Transition,Gujarat,Rajkot,Soybean,528.76,940.1,1.78
+2024,3,Q1,Rabi / Late Rabi,Maharashtra,Solapur,Millets,400.45,594.58,1.48
+2025,3,Q1,Rabi / Late Rabi,Andhra Pradesh,Krishna,Turmeric,572.28,3455.15,6.04
+2024,9,Q3,Kharif,Rajasthan,Ajmer,Turmeric,334.27,2049.94,6.13
+2025,12,Q4,Kharif / Rabi Transition,Karnataka,Tumakuru,Soybean,88.52,169.16,1.91
+2023,2,Q1,Rabi / Late Rabi,Uttar Pradesh,Agra,Turmeric,184.72,1136.81,6.15
+2024,2,Q1,Rabi / Late Rabi,Maharashtra,Nagpur,Wheat,362.51,1191.76,3.29
+2024,3,Q1,Rabi / Late Rabi,Maharashtra,Kolhapur,Turmeric,35.2,184.16,5.23
+2023,4,Q2,Late Rabi / Zaid,Punjab,Bathinda,Maize,293.53,740.49,2.52
+2024,4,Q2,Late Rabi / Zaid,Gujarat,Junagadh,Groundnut,437.68,766.83,1.75
+2022,2,Q1,Rabi / Late Rabi,Telangana,Karimnagar,Soybean,320.98,505.82,1.58
+2024,6,Q2,Late Rabi / Zaid,Andhra Pradesh,Guntur,Chilli,458.78,1072.59,2.34
+2025,9,Q3,Kharif,Telangana,Nalgonda,Soybean,453.03,814.37,1.8
+2025,6,Q2,Late Rabi / Zaid,Gujarat,Rajkot,Pulses,553.15,560.54,1.01
+2025,10,Q4,Kharif / Rabi Transition,Gujarat,Rajkot,Wheat,235.34,798.54,3.39
+2022,2,Q1,Rabi / Late Rabi,Uttar Pradesh,Varanasi,Chilli,469.64,1154.71,2.46
+2022,4,Q2,Late Rabi / Zaid,Karnataka,Tumakuru,Rice,316.18,1193.75,3.78
+2024,8,Q3,Kharif,Rajasthan,Jaipur,Maize,363.48,1627.4,4.48
+2022,7,Q3,Kharif,Karnataka,Belagavi,Wheat,157.38,517.16,3.29
+2025,11,Q4,Kharif / Rabi Transition,West Bengal,Nadia,Soybean,235.76,497.15,2.11
+2024,10,Q4,Kharif / Rabi Transition,Punjab,Ludhiana,Pulses,157.05,188.18,1.2
+2023,1,Q1,Rabi / Late Rabi,Tamil Nadu,Thanjavur,Cotton,529.19,955.2,1.81
+2022,11,Q4,Kharif / Rabi Transition,Tamil Nadu,Madurai,Groundnut,241.18,487.14,2.02
+2024,1,Q1,Rabi / Late Rabi,Karnataka,Belagavi,Wheat,584.73,1925.13,3.29
+2024,4,Q2,Late Rabi / Zaid,Punjab,Jalandhar,Groundnut,213.88,418.01,1.95
+2023,1,Q1,Rabi / Late Rabi,Rajasthan,Ajmer,Turmeric,264.13,1360.45,5.15
+2023,3,Q1,Rabi / Late Rabi,Punjab,Amritsar,Millets,121.45,198.34,1.63
+2023,8,Q3,Kharif,Gujarat,Ahmedabad,Millets,156.58,284.05,1.81
+2023,1,Q1,Rabi / Late Rabi,West Bengal,Bankura,Turmeric,43.49,189.79,4.36
+2023,7,Q3,Kharif,Telangana,Khammam,Pulses,500.53,449.1,0.9
+2023,11,Q4,Kharif / Rabi Transition,Karnataka,Belagavi,Chilli,478.44,988.73,2.07
+2024,4,Q2,Late Rabi / Zaid,Tamil Nadu,Tiruchirappalli,Cotton,85.02,162.62,1.91
+2024,12,Q4,Kharif / Rabi Transition,Uttar Pradesh,Varanasi,Groundnut,513.25,888.69,1.73
+2022,4,Q2,Late Rabi / Zaid,Uttar Pradesh,Lucknow,Rice,297.77,915.65,3.08
+2025,2,Q1,Rabi / Late Rabi,Tamil Nadu,Thanjavur,Soybean,30.93,48.6,1.57
+2025,6,Q2,Late Rabi / Zaid,Uttar Pradesh,Varanasi,Rice,250.53,797.53,3.18
+2022,5,Q2,Late Rabi / Zaid,Telangana,Nalgonda,Soybean,206.41,300.37,1.46
+2025,11,Q4,Kharif / Rabi Transition,Uttar Pradesh,Agra,Millets,86.27,138.55,1.61
+2023,11,Q4,Kharif / Rabi Transition,Telangana,Khammam,Cotton,462.65,805.18,1.74
