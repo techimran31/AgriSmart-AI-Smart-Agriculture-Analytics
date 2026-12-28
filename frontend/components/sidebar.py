@@ -191,11 +191,205 @@ hr {{
     st.html(css)
 
 
-def render_brand_logo(container=st, key: str = "brand_logo_btn") -> None:
+def render_brand_logo(container=st, key: str = "brand_logo_btn", align: str = "left") -> None:
     """Render the clickable AgriSmart AI logo linking to the Home page."""
-    if container.button("🌱 AgriSmart AI", key=key, type="tertiary"):
+    if align == "right" and container is st:
+        _, right_col = st.columns([7.5, 2.5], vertical_alignment="center")
+        target = right_col
+    else:
+        target = container
+
+    if target.button("🌱 AgriSmart AI", key=key, type="tertiary"):
         st.session_state["allow_home_view"] = True
         st.switch_page(PAGES["home"])
+
+
+def apply_auth_styles() -> None:
+    """Apply shared glassmorphic styling for Sign In and Sign Up pages."""
+    st.html(
+        """
+<style>
+.block-container {
+    padding-top: 1.75rem !important;
+    padding-bottom: 1.75rem !important;
+    max-width: 1120px !important;
+}
+
+.auth-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    padding: 0.35rem 0.85rem;
+    border-radius: 999px;
+    background: rgba(16, 185, 129, 0.14);
+    border: 1px solid rgba(52, 211, 153, 0.35);
+    color: #6ee7b7;
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    margin-bottom: 1.1rem;
+}
+
+.auth-hero-title {
+    font-size: 2.35rem !important;
+    line-height: 1.18 !important;
+    font-weight: 800 !important;
+    color: #ecfdf5 !important;
+    margin: 0 0 0.85rem 0 !important;
+    letter-spacing: -0.02em;
+}
+
+.auth-hero-sub {
+    font-size: 1.02rem;
+    line-height: 1.6;
+    color: #a7f3d0;
+    margin: 0 0 1.6rem 0;
+    max-width: 440px;
+}
+
+.auth-feature-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.85rem;
+    max-width: 430px;
+}
+
+.auth-feature-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.85rem;
+    padding: 0.85rem 1rem;
+    border-radius: 14px;
+    background: rgba(7, 25, 18, 0.62);
+    border: 1px solid rgba(52, 211, 153, 0.18);
+    backdrop-filter: blur(10px);
+}
+
+.auth-feature-icon {
+    font-size: 1.25rem;
+    line-height: 1.2;
+    flex-shrink: 0;
+}
+
+.auth-feature-title {
+    font-size: 0.94rem;
+    font-weight: 600;
+    color: #ecfdf5;
+    margin: 0 0 0.15rem 0;
+}
+
+.auth-feature-desc {
+    font-size: 0.83rem;
+    color: #a7f3d0;
+    opacity: 0.85;
+    margin: 0;
+    line-height: 1.4;
+}
+
+/* Unified glassmorphic auth card with fixed comfortable width */
+[data-testid="stVerticalBlockBorderWrapper"] {
+    background: rgba(7, 24, 18, 0.86) !important;
+    border: 1px solid rgba(74, 222, 128, 0.28) !important;
+    border-radius: 22px !important;
+    backdrop-filter: blur(18px) !important;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45) !important;
+    padding: 1.5rem 1.4rem 1.35rem 1.4rem !important;
+    width: 100% !important;
+    max-width: 480px !important;
+    margin-left: auto !important;
+}
+
+/* Dark translucent inputs matching the emerald theme */
+div[data-baseweb="input"],
+div[data-baseweb="base-input"] {
+    background-color: rgba(10, 32, 23, 0.92) !important;
+    border: 1px solid rgba(52, 211, 153, 0.28) !important;
+    border-radius: 11px !important;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+div[data-baseweb="input"]:focus-within,
+div[data-baseweb="base-input"]:focus-within {
+    border-color: #34d399 !important;
+    box-shadow: 0 0 0 3px rgba(52, 211, 153, 0.18) !important;
+}
+
+div[data-baseweb="input"] input,
+div[data-baseweb="base-input"] input {
+    color: #ecfdf5 !important;
+    -webkit-text-fill-color: #ecfdf5 !important;
+    caret-color: #34d399 !important;
+    background: transparent !important;
+    font-size: 0.95rem !important;
+}
+
+div[data-baseweb="input"] input::placeholder,
+div[data-baseweb="base-input"] input::placeholder {
+    color: rgba(167, 243, 208, 0.45) !important;
+    -webkit-text-fill-color: rgba(167, 243, 208, 0.45) !important;
+}
+
+div[data-baseweb="input"] button,
+div[data-baseweb="base-input"] button {
+    color: #a7f3d0 !important;
+}
+
+/* Primary submit button */
+[data-testid="stFormSubmitButton"] > button {
+    background: linear-gradient(135deg, #10b981 0%, #059669 100%) !important;
+    border: 1px solid rgba(110, 231, 183, 0.4) !important;
+    border-radius: 11px !important;
+    color: #ffffff !important;
+    font-weight: 600 !important;
+    font-size: 0.98rem !important;
+    padding: 0.62rem 1rem !important;
+    margin-top: 0.35rem !important;
+    box-shadow: 0 8px 22px rgba(16, 185, 129, 0.28) !important;
+    transition: transform 0.15s ease, box-shadow 0.2s ease, filter 0.2s ease !important;
+}
+
+[data-testid="stFormSubmitButton"] > button:hover {
+    filter: brightness(1.08) !important;
+    transform: translateY(-1px) !important;
+    box-shadow: 0 12px 26px rgba(16, 185, 129, 0.38) !important;
+}
+
+/* Secondary ghost buttons */
+.stButton > button:not([kind="tertiary"]) {
+    background: rgba(16, 185, 129, 0.08) !important;
+    border: 1px solid rgba(52, 211, 153, 0.3) !important;
+    border-radius: 11px !important;
+    color: #a7f3d0 !important;
+    font-weight: 500 !important;
+    transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease !important;
+}
+
+.stButton > button:not([kind="tertiary"]):hover {
+    background: rgba(16, 185, 129, 0.18) !important;
+    border-color: #6ee7b7 !important;
+    color: #ecfdf5 !important;
+}
+
+.auth-divider {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin: 0.85rem 0 0.75rem 0;
+    color: rgba(167, 243, 208, 0.65);
+    font-size: 0.82rem;
+}
+
+.auth-divider::before,
+.auth-divider::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: rgba(52, 211, 153, 0.22);
+}
+</style>
+"""
+    )
 
 
 def render_sidebar() -> dict:
@@ -203,7 +397,7 @@ def render_sidebar() -> dict:
     user = require_auth(PAGES["home"])
     apply_theme(hide_sidebar=False)
 
-    render_brand_logo(container=st, key="page_brand_logo")
+    render_brand_logo(container=st, key="page_brand_logo", align="right")
     render_brand_logo(container=st.sidebar, key="sidebar_brand_logo")
     st.sidebar.caption(f"Signed in as **{user['full_name']}**")
     st.sidebar.divider()
