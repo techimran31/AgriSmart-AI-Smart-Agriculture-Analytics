@@ -18,12 +18,7 @@ if is_authenticated():
 
 apply_theme(hide_sidebar=True)
 
-top_left, top_spacer, top_right = st.columns([3, 5.5, 1.5], vertical_alignment="center")
-with top_left:
-    render_brand_logo(key="signup_brand_logo")
-with top_right:
-    if st.button("← Home", width="stretch", key="signup_home_btn"):
-        st.switch_page(PAGES["home"])
+render_brand_logo(key="signup_brand_logo")
 
 st.html('<div style="height: 3vh;"></div>')
 
