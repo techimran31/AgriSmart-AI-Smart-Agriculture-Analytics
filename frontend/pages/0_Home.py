@@ -10,29 +10,29 @@ if str(PROJECT_ROOT) not in sys.path:
 import streamlit as st
 
 from frontend.components.auth import is_authenticated
-from frontend.components.sidebar import apply_theme
+from frontend.components.sidebar import apply_theme, render_brand_logo
 from frontend.navigation import PAGES
 
-if is_authenticated():
+authenticated = is_authenticated()
+allow_home = st.session_state.pop("allow_home_view", False)
+if authenticated and not allow_home:
     st.switch_page(PAGES["historical"])
 
 apply_theme(hide_sidebar=True)
 
-# Header: left corner logo, right corner Sign In button
+# Header: left corner logo, right corner Sign In / Dashboard button
 nav_left, nav_spacer, nav_right = st.columns([2.2, 6.4, 1.4], vertical_alignment="center")
 
 with nav_left:
-    st.html(
-        '<div style="display:flex;align-items:center;justify-content:flex-start;gap:0.6rem;">'
-        '<span style="font-size:1.75rem;line-height:1;">🌱</span>'
-        '<span style="font-size:1.35rem;font-weight:700;color:#ecfdf5;letter-spacing:0.01em;">'
-        'AgriSmart AI</span>'
-        '</div>'
-    )
+    render_brand_logo(key="home_brand_logo")
 
 with nav_right:
-    if st.button("Sign In", type="primary", width="stretch", key="nav_signin_btn"):
-        st.switch_page(PAGES["signin"])
+    if authenticated:
+        if st.button("Dashboard →", type="primary", width="stretch", key="nav_dashboard_btn"):
+            st.switch_page(PAGES["historical"])
+    else:
+        if st.button("Sign In", type="primary", width="stretch", key="nav_signin_btn"):
+            st.switch_page(PAGES["signin"])
 
 KEY_FEATURES = [
     (

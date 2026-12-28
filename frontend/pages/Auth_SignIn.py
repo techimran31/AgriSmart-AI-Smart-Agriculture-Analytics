@@ -10,7 +10,7 @@ if str(PROJECT_ROOT) not in sys.path:
 import streamlit as st
 
 from frontend.components.auth import authenticate_user, is_authenticated, login_session
-from frontend.components.sidebar import apply_theme
+from frontend.components.sidebar import apply_theme, render_brand_logo
 from frontend.navigation import PAGES
 
 if is_authenticated():
@@ -165,7 +165,7 @@ div[data-baseweb="base-input"] button {
 }
 
 /* Secondary ghost buttons (Back to Home & Create Account) */
-.stButton > button {
+.stButton > button:not([kind="tertiary"]) {
     background: rgba(16, 185, 129, 0.08) !important;
     border: 1px solid rgba(52, 211, 153, 0.3) !important;
     border-radius: 11px !important;
@@ -174,7 +174,7 @@ div[data-baseweb="base-input"] button {
     transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease !important;
 }
 
-.stButton > button:hover {
+.stButton > button:not([kind="tertiary"]):hover {
     background: rgba(16, 185, 129, 0.18) !important;
     border-color: #6ee7b7 !important;
     color: #ecfdf5 !important;
@@ -203,13 +203,7 @@ div[data-baseweb="base-input"] button {
 # Top navigation bar
 top_left, top_spacer, top_right = st.columns([3, 5.5, 1.5], vertical_alignment="center")
 with top_left:
-    st.html(
-        '<div style="display:flex;align-items:center;gap:0.55rem;">'
-        '<span style="font-size:1.65rem;line-height:1;">🌱</span>'
-        '<span style="font-size:1.25rem;font-weight:700;color:#ecfdf5;letter-spacing:0.01em;">'
-        "AgriSmart AI</span>"
-        "</div>"
-    )
+    render_brand_logo(key="signin_brand_logo")
 with top_right:
     if st.button("← Home", width="stretch", key="signin_home_btn"):
         st.switch_page(PAGES["home"])

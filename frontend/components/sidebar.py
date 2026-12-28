@@ -126,6 +126,27 @@ div[data-baseweb="input"] > div {{
     border-color: #86efac;
 }}
 
+button[kind="tertiary"],
+[data-testid="stBaseButton-tertiary"] {{
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    padding: 0.15rem 0 !important;
+    color: #ecfdf5 !important;
+    font-size: 1.35rem !important;
+    font-weight: 700 !important;
+    letter-spacing: 0.01em !important;
+    line-height: 1.2 !important;
+    justify-content: flex-start !important;
+}}
+
+button[kind="tertiary"]:hover,
+[data-testid="stBaseButton-tertiary"]:hover {{
+    background: transparent !important;
+    border: none !important;
+    color: #86efac !important;
+}}
+
 [data-testid="stDataFrame"],
 [data-testid="stFileUploader"] {{
     background: rgba(13, 38, 28, 0.78);
@@ -170,12 +191,20 @@ hr {{
     st.html(css)
 
 
+def render_brand_logo(container=st, key: str = "brand_logo_btn") -> None:
+    """Render the clickable AgriSmart AI logo linking to the Home page."""
+    if container.button("🌱 AgriSmart AI", key=key, type="tertiary"):
+        st.session_state["allow_home_view"] = True
+        st.switch_page(PAGES["home"])
+
+
 def render_sidebar() -> dict:
     """Protect post-login pages and render the minimal authenticated sidebar."""
     user = require_auth(PAGES["home"])
     apply_theme(hide_sidebar=False)
 
-    st.sidebar.markdown("### 🌱 AgriSmart AI")
+    render_brand_logo(container=st, key="page_brand_logo")
+    render_brand_logo(container=st.sidebar, key="sidebar_brand_logo")
     st.sidebar.caption(f"Signed in as **{user['full_name']}**")
     st.sidebar.divider()
 

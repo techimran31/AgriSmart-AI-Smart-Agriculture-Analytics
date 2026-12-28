@@ -10,13 +10,20 @@ if str(PROJECT_ROOT) not in sys.path:
 import streamlit as st
 
 from frontend.components.auth import is_authenticated, login_session, register_user
-from frontend.components.sidebar import apply_theme
+from frontend.components.sidebar import apply_theme, render_brand_logo
 from frontend.navigation import PAGES
 
 if is_authenticated():
     st.switch_page(PAGES["historical"])
 
 apply_theme(hide_sidebar=True)
+
+top_left, top_spacer, top_right = st.columns([3, 5.5, 1.5], vertical_alignment="center")
+with top_left:
+    render_brand_logo(key="signup_brand_logo")
+with top_right:
+    if st.button("← Home", width="stretch", key="signup_home_btn"):
+        st.switch_page(PAGES["home"])
 
 st.html('<div style="height: 3vh;"></div>')
 
