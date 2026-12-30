@@ -68,6 +68,7 @@ def apply_theme(hide_sidebar: bool = False) -> None:
 
 [data-testid="stToolbar"],
 [data-testid="stDecoration"],
+[data-testid="InputInstructions"],
 #MainMenu,
 footer {{
     display: none !important;
