@@ -368,7 +368,7 @@ with st.expander("📤 Upload Data", expanded=True):
         st.session_state.pop("uploaded_crop_samples", None)
 
     if is_uploaded_dataset("crop_recommendation.csv"):
-        if st.button("Reset Crop Dataset to Default", key="reset_crop_dataset_btn"):
+        if st.button("Clear Uploaded Crop Dataset", key="reset_crop_dataset_btn"):
             reset_uploaded_dataset("crop_recommendation.csv")
             st.rerun()
 
@@ -390,7 +390,11 @@ st.write(f"**Months:** {quarter_info['months']}")
 
 df = load_dataset("crop_recommendation.csv")
 if df.empty:
-    st.error("Crop recommendation dataset is missing or empty.")
+    st.info(
+        "No crop recommendation dataset uploaded yet. Please upload a labelled CSV dataset "
+        "(with N, P, K, temperature, humidity, ph, rainfall, and label/crop columns) "
+        "in the **Upload Data** section above."
+    )
     st.stop()
 
 missing_columns = [col for col in FEATURES + [TARGET] if col not in df.columns]

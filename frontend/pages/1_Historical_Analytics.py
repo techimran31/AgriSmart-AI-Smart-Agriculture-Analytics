@@ -243,7 +243,7 @@ with st.expander("📤 Upload Data", expanded=True):
             st.error(f"Could not read uploaded CSV: {exc}")
 
     if is_uploaded_dataset(target_filename):
-        if st.button(f"Reset {upload_target} to Default Dataset", key="reset_uploaded_btn"):
+        if st.button(f"Clear Uploaded {upload_target} Dataset", key="reset_uploaded_btn"):
             reset_uploaded_dataset(target_filename)
             st.rerun()
 
@@ -263,7 +263,10 @@ dataset_filename = DATASETS[selected_dataset]
 raw_df = load_dataset(dataset_filename)
 
 if raw_df.empty:
-    st.error(f"{selected_dataset} dataset ({dataset_filename}) is missing or empty.")
+    st.info(
+        f"No {selected_dataset} dataset uploaded yet. Please upload a CSV file in the "
+        f"**Upload Data** section above to view {selected_dataset} analytics."
+    )
     st.stop()
 
 df = extract_year_quarter(raw_df)

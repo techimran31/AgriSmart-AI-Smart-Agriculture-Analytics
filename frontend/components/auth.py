@@ -140,9 +140,33 @@ def login_session(user: dict) -> None:
 
 
 def logout_session() -> None:
-    """Clear the authenticated user from session state."""
+    """Clear the authenticated user and session datasets from session state."""
     st.session_state["authenticated"] = False
-    st.session_state.pop("user", None)
+    for key in (
+        "user",
+        "uploaded_datasets",
+        "uploaded_crop_samples",
+        "latest_recommendation",
+        "latest_batch_recommendation",
+    ):
+        st.session_state.pop(key, None)
+
+
+def get_user_profile(user_id: int) -> dict | None:
+    """Fetch full account details for the given user id."""
+    init_auth_db()
+    with _get_connection() as conn:
+        row = conn.execute(
+            """
+            SELECT id, full_name, username, email, created_at
+            FROM users
+            WHERE id = ?
+            """,
+            (user_id,),
+        ).fetchone()
+    if row is None:
+        return None
+    return dict(row)
 
 
 def require_auth(home_page) -> dict:

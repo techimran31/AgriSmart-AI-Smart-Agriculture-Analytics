@@ -1,35 +1,15 @@
-"""Dataset loading, time extraction, and filtering helpers."""
-
-from pathlib import Path
+"""Dataset upload, session storage, time extraction, and filtering helpers."""
 
 import pandas as pd
 import streamlit as st
 
-PROJECT_ROOT = Path(__file__).resolve().parents[2]
-
-
-def get_data_dir() -> Path:
-    """Resolve the active CSV data directory (backend/data or data)."""
-    backend_data = PROJECT_ROOT / "backend" / "data"
-    if backend_data.exists():
-        return backend_data
-    return PROJECT_ROOT / "data"
-
 
 def load_dataset(filename: str) -> pd.DataFrame:
-    """Load an uploaded override if present, otherwise read the CSV from disk."""
+    """Load a user-uploaded dataset from session state, or return an empty DataFrame."""
     uploaded_map = st.session_state.get("uploaded_datasets", {})
     if filename in uploaded_map and uploaded_map[filename] is not None:
         return uploaded_map[filename].copy()
-
-    file_path = get_data_dir() / filename
-    if not file_path.exists():
-        return pd.DataFrame()
-
-    try:
-        return pd.read_csv(file_path)
-    except (pd.errors.EmptyDataError, pd.errors.ParserError, OSError):
-        return pd.DataFrame()
+    return pd.DataFrame()
 
 
 def save_uploaded_dataset(filename: str, df: pd.DataFrame) -> None:
@@ -40,14 +20,20 @@ def save_uploaded_dataset(filename: str, df: pd.DataFrame) -> None:
 
 
 def reset_uploaded_dataset(filename: str) -> None:
-    """Clear an uploaded dataset override to restore the default CSV."""
+    """Remove an uploaded dataset from session state."""
     uploaded_map = st.session_state.get("uploaded_datasets", {})
     uploaded_map.pop(filename, None)
 
 
 def is_uploaded_dataset(filename: str) -> bool:
-    """Return True if the dataset currently has an uploaded override in session."""
+    """Return True if the dataset has been uploaded in the current session."""
     return filename in st.session_state.get("uploaded_datasets", {})
+
+
+def list_uploaded_datasets() -> dict[str, pd.DataFrame]:
+    """Return all datasets uploaded in the current session."""
+    uploaded_map = st.session_state.get("uploaded_datasets", {})
+    return {k: v for k, v in uploaded_map.items() if v is not None}
 
 
 def extract_year_quarter(df: pd.DataFrame) -> pd.DataFrame:

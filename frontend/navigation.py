@@ -33,4 +33,9 @@ PAGES = {
         title="Crop Recommendation",
         icon="🌾",
     ),
+    "profile": st.Page(
+        str(PAGES_DIR / "3_Profile.py"),
+        title="Profile",
+        icon="👤",
+    ),
 }

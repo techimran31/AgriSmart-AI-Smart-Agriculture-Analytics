@@ -186,6 +186,34 @@ hr {{
     margin: 0;
     line-height: 1.6;
 }}
+
+[data-testid="stPopover"] {{
+    display: flex;
+    justify-content: flex-end;
+}}
+
+[data-testid="stPopover"] > button {{
+    background: rgba(13, 38, 28, 0.88) !important;
+    border: 1px solid rgba(54, 166, 108, 0.5) !important;
+    border-radius: 999px !important;
+    color: #ecfdf5 !important;
+    font-weight: 600 !important;
+    padding: 0.4rem 1rem !important;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25) !important;
+}}
+
+[data-testid="stPopover"] > button:hover {{
+    background: rgba(22, 131, 75, 0.45) !important;
+    border-color: #86efac !important;
+    color: #ffffff !important;
+}}
+
+[data-testid="stPopoverBody"] {{
+    background: rgba(7, 24, 18, 0.96) !important;
+    border: 1px solid rgba(54, 166, 108, 0.45) !important;
+    border-radius: 14px !important;
+    backdrop-filter: blur(14px) !important;
+}}
 </style>
 """
     st.html(css)
@@ -393,31 +421,27 @@ div[data-baseweb="base-input"] button {
 
 
 def render_sidebar() -> dict:
-    """Protect post-login pages and render the minimal authenticated sidebar."""
+    """Protect post-login pages and render the top header nav bar."""
     user = require_auth(PAGES["home"])
-    apply_theme(hide_sidebar=False)
+    apply_theme(hide_sidebar=True)
 
-    render_brand_logo(container=st, key="page_brand_logo", align="left")
-    render_brand_logo(container=st.sidebar, key="sidebar_brand_logo")
-    st.sidebar.caption(f"Signed in as **{user['full_name']}**")
-    st.sidebar.divider()
+    nav_left, nav_spacer, nav_right = st.columns([2.5, 5.0, 2.5], vertical_alignment="center")
 
-    st.sidebar.page_link(
-        PAGES["historical"],
-        label="Historical Analytics",
-        icon="📊",
-    )
-    st.sidebar.caption("(Soil, Crop, Weather)")
+    with nav_left:
+        render_brand_logo(container=nav_left, key="page_brand_logo", align="left")
 
-    st.sidebar.page_link(
-        PAGES["recommendation"],
-        label="Crop Recommendation",
-        icon="🌾",
-    )
+    with nav_right:
+        with st.popover(f"👤 {user['full_name']}"):
+            if st.button("👤 Profile", key="nav_menu_profile", width="stretch"):
+                st.switch_page(PAGES["profile"])
+            if st.button("📊 Historical Analytics", key="nav_menu_historical", width="stretch"):
+                st.switch_page(PAGES["historical"])
+            if st.button("🌾 Crop Recommendation", key="nav_menu_recommendation", width="stretch"):
+                st.switch_page(PAGES["recommendation"])
+            st.divider()
+            if st.button("🚪 Sign Out", key="nav_menu_signout", width="stretch"):
+                logout_session()
+                st.switch_page(PAGES["home"])
 
-    st.sidebar.divider()
-    if st.sidebar.button("Logout", width="stretch"):
-        logout_session()
-        st.switch_page(PAGES["home"])
-
+    st.html('<hr style="margin: 0.35rem 0 1.25rem 0; border-color: rgba(54, 166, 108, 0.28);" />')
     return user

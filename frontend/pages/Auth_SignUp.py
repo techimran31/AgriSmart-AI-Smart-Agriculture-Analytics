@@ -56,7 +56,7 @@ with left_col:
       <div class="auth-feature-icon">⚡</div>
       <div>
         <p class="auth-feature-title">Instant Setup</p>
-        <p class="auth-feature-desc">Upload your own CSV datasets or start immediately with built-in data.</p>
+        <p class="auth-feature-desc">Upload your own CSV datasets anytime after signing in.</p>
       </div>
     </div>
   </div>
