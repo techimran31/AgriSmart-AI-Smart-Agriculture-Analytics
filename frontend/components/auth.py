@@ -95,6 +95,48 @@ def register_user(
     }
 
 
+def reset_password(
+    username: str,
+    email: str,
+    new_password: str,
+) -> tuple[bool, str]:
+    """Verify username + email and update the account password."""
+    init_auth_db()
+
+    clean_username = username.strip().lower()
+    clean_email = email.strip().lower()
+
+    if not clean_username or not clean_email or not new_password:
+        return False, "Username, email, and new password are required."
+    if len(new_password) < 6:
+        return False, "New password must be at least 6 characters long."
+
+    with _get_connection() as conn:
+        row = conn.execute(
+            """
+            SELECT id FROM users
+            WHERE lower(username) = ? AND lower(email) = ?
+            """,
+            (clean_username, clean_email),
+        ).fetchone()
+
+        if row is None:
+            return False, "No account found matching that username and email."
+
+        password_hash, salt = _hash_password(new_password)
+        conn.execute(
+            """
+            UPDATE users
+            SET password_hash = ?, salt = ?
+            WHERE id = ?
+            """,
+            (password_hash, salt, row["id"]),
+        )
+        conn.commit()
+
+    return True, "Password reset successfully. Please sign in with your new password."
+
+
 def authenticate_user(identifier: str, password: str) -> tuple[bool, str | dict]:
     """Authenticate a user by username or email and password."""
     init_auth_db()
@@ -223,6 +265,48 @@ def update_user_profile(
         "username": clean_username,
         "email": clean_email,
     }
+
+
+def reset_password(
+    username: str,
+    email: str,
+    new_password: str,
+) -> tuple[bool, str]:
+    """Verify username + email and update the account password."""
+    init_auth_db()
+
+    clean_username = username.strip().lower()
+    clean_email = email.strip().lower()
+
+    if not clean_username or not clean_email or not new_password:
+        return False, "Username, email, and new password are required."
+    if len(new_password) < 6:
+        return False, "New password must be at least 6 characters long."
+
+    with _get_connection() as conn:
+        row = conn.execute(
+            """
+            SELECT id FROM users
+            WHERE lower(username) = ? AND lower(email) = ?
+            """,
+            (clean_username, clean_email),
+        ).fetchone()
+
+        if row is None:
+            return False, "No account found matching that username and email."
+
+        password_hash, salt = _hash_password(new_password)
+        conn.execute(
+            """
+            UPDATE users
+            SET password_hash = ?, salt = ?
+            WHERE id = ?
+            """,
+            (password_hash, salt, row["id"]),
+        )
+        conn.commit()
+
+    return True, "Password reset successfully. Please sign in with your new password."
 
 
 def require_auth(home_page) -> dict:

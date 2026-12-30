@@ -9,7 +9,7 @@ if str(PROJECT_ROOT) not in sys.path:
 
 import streamlit as st
 
-from frontend.components.auth import authenticate_user, is_authenticated, login_session
+from frontend.components.auth import authenticate_user, is_authenticated, login_session, reset_password
 from frontend.components.sidebar import apply_auth_styles, apply_theme, render_brand_logo
 from frontend.navigation import PAGES
 
@@ -67,35 +67,113 @@ with left_col:
 with right_col:
     with st.container(border=True):
         st.html(
-            '<div style="margin-bottom: 1.15rem;">'
-            '<h2 style="margin: 0 0 0.25rem 0; font-size: 1.65rem; font-weight: 700; color: #ecfdf5;">'
-            "Welcome back</h2>"
-            '<p style="margin: 0; font-size: 0.92rem; color: #a7f3d0; opacity: 0.88;">'
-            "Sign in to access your AgriSmart AI workspace.</p>"
-            "</div>"
+            """
+<style>
+.forgot-pw-wrap button {
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+    margin: -0.25rem 0 0.35rem 0 !important;
+    font-size: 0.85rem !important;
+    font-weight: 500 !important;
+    color: #6ee7b7 !important;
+    min-height: 0 !important;
+    line-height: 1.3 !important;
+}
+.forgot-pw-wrap button:hover {
+    color: #ecfdf5 !important;
+    text-decoration: underline !important;
+    background: transparent !important;
+}
+</style>
+"""
         )
 
-        with st.form("signin_form", clear_on_submit=False, border=False):
+        if st.session_state.get("show_forgot_password", False):
+            st.html(
+                '<div style="margin-bottom: 1.15rem;">'
+                '<h2 style="margin: 0 0 0.25rem 0; font-size: 1.65rem; font-weight: 700; color: #ecfdf5;">'
+                "Reset Password</h2>"
+                '<p style="margin: 0; font-size: 0.92rem; color: #a7f3d0; opacity: 0.88;">'
+                "Verify your username and email to set a new password.</p>"
+                "</div>"
+            )
+
+            with st.form("forgot_password_form", clear_on_submit=False, border=False):
+                fp_username = st.text_input("Username", placeholder="Enter your username")
+                fp_email = st.text_input("Registered Email", placeholder="you@example.com")
+                fp_new_pw = st.text_input(
+                    "New Password",
+                    type="password",
+                    placeholder="Min 6 characters",
+                )
+                fp_confirm_pw = st.text_input(
+                    "Confirm New Password",
+                    type="password",
+                    placeholder="Re-enter new password",
+                )
+                fp_submit = st.form_submit_button("Reset Password →", type="primary", width="stretch")
+
+            if fp_submit:
+                if fp_new_pw != fp_confirm_pw:
+                    st.error("New passwords do not match.")
+                else:
+                    ok, msg = reset_password(fp_username, fp_email, fp_new_pw)
+                    if ok:
+                        st.session_state["show_forgot_password"] = False
+                        st.session_state["password_reset_success"] = msg
+                        st.rerun()
+                    else:
+                        st.error(msg)
+
+            if st.button("← Back to Sign In", width="stretch", key="back_to_signin_btn"):
+                st.session_state["show_forgot_password"] = False
+                st.rerun()
+        else:
+            st.html(
+                '<div style="margin-bottom: 1.15rem;">'
+                '<h2 style="margin: 0 0 0.25rem 0; font-size: 1.65rem; font-weight: 700; color: #ecfdf5;">'
+                "Welcome back</h2>"
+                '<p style="margin: 0; font-size: 0.92rem; color: #a7f3d0; opacity: 0.88;">'
+                "Sign in to access your AgriSmart AI workspace.</p>"
+                "</div>"
+            )
+
+            if reset_msg := st.session_state.pop("password_reset_success", None):
+                st.success(reset_msg)
+
             identifier = st.text_input(
                 "Username or Email",
                 placeholder="you@example.com or username",
+                key="signin_identifier",
             )
             password = st.text_input(
                 "Password",
                 type="password",
                 placeholder="Enter your password",
+                key="signin_password",
             )
-            submitted = st.form_submit_button("Sign In →", type="primary", width="stretch")
 
-        if submitted:
-            ok, result = authenticate_user(identifier, password)
-            if ok:
-                login_session(result)
-                st.switch_page(PAGES["historical"])
-            else:
-                st.error(result)
+            st.html('<div class="forgot-pw-wrap">')
+            _, fp_col = st.columns([1.4, 1.0])
+            with fp_col:
+                if st.button("Forgot password?", key="forgot_password_btn", width="stretch"):
+                    st.session_state["show_forgot_password"] = True
+                    st.rerun()
+            st.html("</div>")
 
-        st.html('<div class="auth-divider">New to AgriSmart AI?</div>')
+            submitted = st.button("Sign In →", type="primary", width="stretch", key="signin_submit_btn")
 
-        if st.button("Create an account", width="stretch", key="goto_signup_btn"):
-            st.switch_page(PAGES["signup"])
+            if submitted:
+                ok, result = authenticate_user(identifier, password)
+                if ok:
+                    login_session(result)
+                    st.switch_page(PAGES["historical"])
+                else:
+                    st.error(result)
+
+            st.html('<div class="auth-divider">New to AgriSmart AI?</div>')
+
+            if st.button("Create an account", width="stretch", key="goto_signup_btn"):
+                st.switch_page(PAGES["signup"])

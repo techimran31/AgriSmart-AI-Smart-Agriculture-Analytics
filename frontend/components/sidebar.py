@@ -493,8 +493,9 @@ div[data-baseweb="base-input"] button {
     color: #a7f3d0 !important;
 }
 
-/* Primary submit button */
-[data-testid="stFormSubmitButton"] > button {
+/* Primary submit / action buttons */
+[data-testid="stFormSubmitButton"] > button,
+.stButton > button[kind="primary"] {
     background: linear-gradient(135deg, #10b981 0%, #059669 100%) !important;
     border: 1px solid rgba(110, 231, 183, 0.4) !important;
     border-radius: 11px !important;
@@ -507,14 +508,15 @@ div[data-baseweb="base-input"] button {
     transition: transform 0.15s ease, box-shadow 0.2s ease, filter 0.2s ease !important;
 }
 
-[data-testid="stFormSubmitButton"] > button:hover {
+[data-testid="stFormSubmitButton"] > button:hover,
+.stButton > button[kind="primary"]:hover {
     filter: brightness(1.08) !important;
     transform: translateY(-1px) !important;
     box-shadow: 0 12px 26px rgba(16, 185, 129, 0.38) !important;
 }
 
 /* Secondary ghost buttons */
-.stButton > button:not([kind="tertiary"]) {
+.stButton > button[kind="secondary"] {
     background: rgba(16, 185, 129, 0.08) !important;
     border: 1px solid rgba(52, 211, 153, 0.3) !important;
     border-radius: 11px !important;
@@ -523,7 +525,7 @@ div[data-baseweb="base-input"] button {
     transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease !important;
 }
 
-.stButton > button:not([kind="tertiary"]):hover {
+.stButton > button[kind="secondary"]:hover {
     background: rgba(16, 185, 129, 0.18) !important;
     border-color: #6ee7b7 !important;
     color: #ecfdf5 !important;
