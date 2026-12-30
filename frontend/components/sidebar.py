@@ -103,9 +103,47 @@ p, label, .stMarkdown {{
 
 div[data-baseweb="select"] > div,
 div[data-baseweb="input"] > div {{
-    background-color: rgba(13, 38, 28, 0.9) !important;
+    background-color: rgba(10, 32, 23, 0.92) !important;
     border-color: rgba(54, 166, 108, 0.45) !important;
-    border-radius: 9px;
+    border-radius: 9px !important;
+    color: #ecfdf5 !important;
+}}
+
+div[data-baseweb="select"] span,
+div[data-baseweb="select"] svg,
+div[data-baseweb="select"] input {{
+    color: #ecfdf5 !important;
+    fill: #a7f3d0 !important;
+}}
+
+div[data-baseweb="popover"] > div,
+ul[role="listbox"] {{
+    background-color: #081c14 !important;
+    border: 1px solid rgba(54, 166, 108, 0.45) !important;
+    border-radius: 10px !important;
+}}
+
+li[role="option"] {{
+    background-color: transparent !important;
+    color: #d1fae5 !important;
+}}
+
+li[role="option"]:hover,
+li[role="option"][aria-selected="true"] {{
+    background-color: rgba(16, 185, 129, 0.24) !important;
+    color: #ffffff !important;
+}}
+
+[data-testid="stNumberInput"] > div,
+[data-testid="stNumberInput"] button {{
+    background-color: rgba(10, 32, 23, 0.92) !important;
+    border-color: rgba(54, 166, 108, 0.45) !important;
+    color: #ecfdf5 !important;
+}}
+
+[data-testid="stNumberInput"] input {{
+    color: #ecfdf5 !important;
+    -webkit-text-fill-color: #ecfdf5 !important;
 }}
 
 .stButton > button,
@@ -147,16 +185,77 @@ button[kind="tertiary"]:hover,
     color: #86efac !important;
 }}
 
-[data-testid="stDataFrame"],
-[data-testid="stFileUploader"] {{
-    background: rgba(13, 38, 28, 0.78);
-    border: 1px solid rgba(54, 166, 108, 0.35);
-    border-radius: 12px;
+[data-testid="stExpander"] {{
+    background: rgba(8, 26, 19, 0.86) !important;
+    border: 1px solid rgba(54, 166, 108, 0.38) !important;
+    border-radius: 14px !important;
+    overflow: hidden;
+}}
+
+[data-testid="stExpander"] details,
+[data-testid="stExpander"] summary {{
+    background: rgba(11, 34, 24, 0.92) !important;
+    color: #ecfdf5 !important;
+    border: none !important;
+}}
+
+[data-testid="stExpander"] summary:hover {{
+    background: rgba(16, 50, 35, 0.95) !important;
+    color: #86efac !important;
+}}
+
+[data-testid="stExpander"] summary svg {{
+    fill: #86efac !important;
+    color: #86efac !important;
+}}
+
+[data-testid="stDataFrame"] {{
+    background: rgba(10, 32, 23, 0.88) !important;
+    border: 1px solid rgba(54, 166, 108, 0.35) !important;
+    border-radius: 12px !important;
     padding: 8px;
 }}
 
+[data-testid="stFileUploader"] {{
+    background: rgba(10, 32, 23, 0.85) !important;
+    border: 1px solid rgba(54, 166, 108, 0.35) !important;
+    border-radius: 12px !important;
+    padding: 8px;
+}}
+
+[data-testid="stFileUploaderDropzone"] {{
+    background: rgba(7, 22, 16, 0.92) !important;
+    border: 1px dashed rgba(52, 211, 153, 0.45) !important;
+    border-radius: 10px !important;
+    color: #d1fae5 !important;
+}}
+
+[data-testid="stFileUploaderDropzone"] * {{
+    color: #d1fae5 !important;
+}}
+
+[data-testid="stFileUploaderDropzone"] button {{
+    background: #16834b !important;
+    color: #ffffff !important;
+    border: 1px solid #36a66c !important;
+    border-radius: 8px !important;
+}}
+
+[data-testid="stFileUploaderDropzone"] button:hover {{
+    background: #20a45f !important;
+    border-color: #86efac !important;
+}}
+
 [data-testid="stAlert"] {{
-    border-radius: 12px;
+    background: rgba(10, 34, 24, 0.9) !important;
+    border: 1px solid rgba(54, 166, 108, 0.42) !important;
+    border-radius: 12px !important;
+    color: #ecfdf5 !important;
+}}
+
+[data-testid="stAlert"] p,
+[data-testid="stAlert"] div {{
+    color: #ecfdf5 !important;
 }}
 
 hr {{
@@ -193,12 +292,13 @@ hr {{
 }}
 
 [data-testid="stPopover"] > button {{
-    background: rgba(13, 38, 28, 0.88) !important;
-    border: 1px solid rgba(54, 166, 108, 0.5) !important;
+    background: rgba(10, 32, 23, 0.9) !important;
+    border: 1px solid rgba(52, 211, 153, 0.45) !important;
     border-radius: 999px !important;
     color: #ecfdf5 !important;
+    font-size: 0.9rem !important;
     font-weight: 600 !important;
-    padding: 0.4rem 1rem !important;
+    padding: 0.35rem 0.9rem !important;
     box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25) !important;
 }}
 
@@ -209,10 +309,40 @@ hr {{
 }}
 
 [data-testid="stPopoverBody"] {{
-    background: rgba(7, 24, 18, 0.96) !important;
-    border: 1px solid rgba(54, 166, 108, 0.45) !important;
+    background: rgba(6, 22, 16, 0.97) !important;
+    border: 1px solid rgba(52, 211, 153, 0.38) !important;
     border-radius: 14px !important;
-    backdrop-filter: blur(14px) !important;
+    backdrop-filter: blur(16px) !important;
+    box-shadow: 0 16px 38px rgba(0, 0, 0, 0.55) !important;
+    min-width: 205px !important;
+    max-width: 225px !important;
+    padding: 0.45rem !important;
+}}
+
+[data-testid="stPopoverBody"] [data-testid="stVerticalBlock"] {{
+    gap: 0.2rem !important;
+}}
+
+[data-testid="stPopoverBody"] .stButton > button {{
+    background: transparent !important;
+    border: none !important;
+    border-radius: 8px !important;
+    color: #d1fae5 !important;
+    font-size: 0.87rem !important;
+    font-weight: 500 !important;
+    padding: 0.4rem 0.7rem !important;
+    justify-content: flex-start !important;
+    box-shadow: none !important;
+}}
+
+[data-testid="stPopoverBody"] .stButton > button:hover {{
+    background: rgba(16, 185, 129, 0.22) !important;
+    color: #ffffff !important;
+}}
+
+[data-testid="stPopoverBody"] hr {{
+    margin: 0.25rem 0 !important;
+    border-color: rgba(54, 166, 108, 0.28) !important;
 }}
 </style>
 """
@@ -424,6 +554,18 @@ def render_sidebar() -> dict:
     """Protect post-login pages and render the top header nav bar."""
     user = require_auth(PAGES["home"])
     apply_theme(hide_sidebar=True)
+
+    st.html(
+        """
+<style>
+[data-testid="stMainBlockContainer"],
+.block-container {
+    max-width: 100% !important;
+    padding: 1.25rem 2.5rem 2rem 2.5rem !important;
+}
+</style>
+"""
+    )
 
     nav_left, nav_spacer, nav_right = st.columns([2.5, 5.0, 2.5], vertical_alignment="center")
 
