@@ -587,3 +587,41 @@ def render_sidebar() -> dict:
 
     st.html('<hr style="margin: 0.35rem 0 1.25rem 0; border-color: rgba(54, 166, 108, 0.28);" />')
     return user
+
+
+def render_footer() -> None:
+    """Render the shared AgriSmart AI footer."""
+    st.html(
+        """
+<style>
+.agri-page-footer {
+    margin-top: 2.5rem;
+    padding: 1.5rem 1rem 0.5rem 1rem;
+    border-top: 1px solid rgba(74, 222, 128, 0.2);
+    text-align: center;
+}
+.agri-footer-tagline {
+    font-size: 0.98rem;
+    font-weight: 600;
+    color: #ecfdf5;
+    margin: 0 0 0.25rem 0;
+}
+.agri-footer-mission {
+    font-size: 0.9rem;
+    color: #bbf7d0;
+    margin: 0 0 0.75rem 0;
+}
+.agri-footer-copy {
+    font-size: 0.82rem;
+    color: #86efac;
+    opacity: 0.8;
+    margin: 0;
+}
+</style>
+<div class="agri-page-footer">
+    <p class="agri-footer-tagline">Smart Decisions. Better Farming.</p>
+    <p class="agri-footer-mission">Building a Sustainable Agricultural Future 🌍</p>
+    <p class="agri-footer-copy">© 2026 AgriSmart AI. All Rights Reserved.</p>
+</div>
+"""
+    )

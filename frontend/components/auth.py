@@ -169,6 +169,62 @@ def get_user_profile(user_id: int) -> dict | None:
     return dict(row)
 
 
+def update_user_profile(
+    user_id: int,
+    full_name: str,
+    username: str,
+    email: str,
+    new_password: str = "",
+) -> tuple[bool, str | dict]:
+    """Update a user's profile details (and optionally password)."""
+    init_auth_db()
+
+    clean_name = full_name.strip()
+    clean_username = username.strip().lower()
+    clean_email = email.strip().lower()
+
+    if not clean_name or not clean_username or not clean_email:
+        return False, "Full name, username, and email are required."
+    if len(clean_username) < 3:
+        return False, "Username must be at least 3 characters long."
+    if "@" not in clean_email or "." not in clean_email.split("@")[-1]:
+        return False, "Please enter a valid email address."
+    if new_password and len(new_password) < 6:
+        return False, "New password must be at least 6 characters long."
+
+    try:
+        with _get_connection() as conn:
+            if new_password:
+                password_hash, salt = _hash_password(new_password)
+                conn.execute(
+                    """
+                    UPDATE users
+                    SET full_name = ?, username = ?, email = ?, password_hash = ?, salt = ?
+                    WHERE id = ?
+                    """,
+                    (clean_name, clean_username, clean_email, password_hash, salt, user_id),
+                )
+            else:
+                conn.execute(
+                    """
+                    UPDATE users
+                    SET full_name = ?, username = ?, email = ?
+                    WHERE id = ?
+                    """,
+                    (clean_name, clean_username, clean_email, user_id),
+                )
+            conn.commit()
+    except sqlite3.IntegrityError:
+        return False, "That username or email is already in use by another account."
+
+    return True, {
+        "id": user_id,
+        "full_name": clean_name,
+        "username": clean_username,
+        "email": clean_email,
+    }
+
+
 def require_auth(home_page) -> dict:
     """Redirect unauthenticated visitors back to Home and return the user dict."""
     if not is_authenticated():
