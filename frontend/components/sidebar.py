@@ -247,15 +247,24 @@ button[kind="tertiary"]:hover,
     border-color: #86efac !important;
 }}
 
-[data-testid="stAlert"] {{
-    background: rgba(10, 34, 24, 0.9) !important;
-    border: 1px solid rgba(54, 166, 108, 0.42) !important;
+[data-testid="stAlert"],
+[data-testid="stAlert"] > div,
+[data-testid="stAlertContainer"],
+[data-testid="stNotification"],
+[data-baseweb="notification"],
+[role="alert"] {{
+    background: transparent !important;
+    background-color: transparent !important;
+    border-color: rgba(54, 166, 108, 0.38) !important;
     border-radius: 12px !important;
+    box-shadow: none !important;
     color: #ecfdf5 !important;
 }}
 
 [data-testid="stAlert"] p,
-[data-testid="stAlert"] div {{
+[data-testid="stAlert"] div,
+[data-testid="stAlertContainer"] p,
+[data-testid="stAlertContainer"] div {{
     color: #ecfdf5 !important;
 }}
 
