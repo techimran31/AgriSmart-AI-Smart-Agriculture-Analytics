@@ -69,22 +69,34 @@ with right_col:
         st.html(
             """
 <style>
-.forgot-pw-wrap button {
+.st-key-forgot_password_btn,
+[data-testid="stVerticalBlockBorderWrapper"] [data-testid="stBaseButton-tertiary"] {
+    display: flex !important;
+    justify-content: flex-end !important;
+}
+.st-key-forgot_password_btn button,
+[data-testid="stVerticalBlockBorderWrapper"] button[kind="tertiary"],
+[data-testid="stVerticalBlockBorderWrapper"] [data-testid="stBaseButton-tertiary"] {
     background: transparent !important;
     border: none !important;
     box-shadow: none !important;
     padding: 0 !important;
-    margin: -0.25rem 0 0.35rem 0 !important;
+    margin: -0.25rem 0 0.45rem 0 !important;
     font-size: 0.85rem !important;
     font-weight: 500 !important;
     color: #6ee7b7 !important;
     min-height: 0 !important;
+    height: auto !important;
+    width: auto !important;
     line-height: 1.3 !important;
 }
-.forgot-pw-wrap button:hover {
+.st-key-forgot_password_btn button:hover,
+[data-testid="stVerticalBlockBorderWrapper"] button[kind="tertiary"]:hover,
+[data-testid="stVerticalBlockBorderWrapper"] [data-testid="stBaseButton-tertiary"]:hover {
     color: #ecfdf5 !important;
     text-decoration: underline !important;
     background: transparent !important;
+    border: none !important;
 }
 </style>
 """
@@ -155,13 +167,11 @@ with right_col:
                 key="signin_password",
             )
 
-            st.html('<div class="forgot-pw-wrap">')
             _, fp_col = st.columns([1.4, 1.0])
             with fp_col:
-                if st.button("Forgot password?", key="forgot_password_btn", width="stretch"):
+                if st.button("Forgot password?", key="forgot_password_btn", type="tertiary"):
                     st.session_state["show_forgot_password"] = True
                     st.rerun()
-            st.html("</div>")
 
             submitted = st.button("Sign In →", type="primary", width="stretch", key="signin_submit_btn")
 
